@@ -76,6 +76,23 @@ class CustomLearnHaxTheme extends LearnEraMixin(HaxMarketingTheme) {
   renderContentTop() {
     return html`<learn-stage .page="${this._page}"></learn-stage>`;
   }
+  // The page is read before the first render, so a drawn page (and the
+  // server that draws it) has the stage from the start: read 150ms later,
+  // the stage appeared after the theme took over and moved the page
+  // (haxtheweb/issues#3431). In the browser the page is already this
+  // element's children when it upgrades on a drawn page; on the server it
+  // has none, and the page comes as HTML (serverPageContent).
+  willUpdate(changed) {
+    if (super.willUpdate) super.willUpdate(changed);
+    if (!this.hasUpdated && !this.__pageRead) {
+      this.__pageRead = true;
+      if (this.children && this.children.length) {
+        this.__readPage();
+      } else if (typeof this.serverPageContent === "string" && this.serverPageContent) {
+        this.__readPageMarkup(this.serverPageContent);
+      }
+    }
+  }
   updated(changed) {
     if (super.updated) super.updated(changed);
     if (changed.has("era")) this.__skin();
@@ -121,6 +138,46 @@ class CustomLearnHaxTheme extends LearnEraMixin(HaxMarketingTheme) {
       : null;
     this.hasStage = !!video;
   }
+  // the same reading from the page's HTML, where there are no elements (the
+  // server). Chapters have no element to go to until the browser reads the
+  // page again; the gallery is only known to be there.
+  __readPageMarkup(markup) {
+    const rest = String(markup)
+      .replace(/<!--[\s\S]*?-->/g, "")
+      .replace(/^\s*(?:<page-break\b[^>]*>\s*<\/page-break>\s*|<page-break\b[^>]*\/>\s*)*/i, "");
+    const opening = /^\s*<video-player\b([^>]*)>/i.exec(rest);
+    if (!opening) {
+      this._page = null;
+      this.hasStage = false;
+      return;
+    }
+    const attr = (name) => {
+      const found = new RegExp("\\s" + name + '="([^"]*)"', "i").exec(opening[1]);
+      return found ? learnPageText(found[1]) : "";
+    };
+    const active = this._all.find((i) => i.id === this.activeId);
+    this._page = {
+      title: attr("media-title") || (active ? active.title : ""),
+      video: attr("source"),
+      track: attr("track"),
+      chapters: Array.from(rest.matchAll(/<h2\b[^>]*>([\s\S]*?)<\/h2>/gi)).map((m) => ({
+        text: learnPageText(m[1].replace(/<[^>]*>/g, "")).trim(),
+        el: null,
+      })),
+      gallery: /<media-image\b/i.test(rest) ? true : null,
+    };
+    this.hasStage = !!this._page.video;
+  }
+}
+// the text of an attribute value or a heading, with the entities HAX writes
+function learnPageText(value) {
+  return String(value)
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&");
 }
 globalThis.customElements.define(CustomLearnHaxTheme.tag, CustomLearnHaxTheme);
 export { CustomLearnHaxTheme };
