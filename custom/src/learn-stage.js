@@ -230,7 +230,7 @@ export class LearnStage extends LearnEraMixin(DDD) {
       : this.player();
   }
   go(el) {
-    if (!el) return;
+    if (!el || typeof el.scrollIntoView !== "function") return;
     el.scrollIntoView({ block: "start" });
     el.setAttribute("tabindex", "-1");
     el.focus({ preventScroll: true });
