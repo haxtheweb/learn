@@ -142,9 +142,7 @@ class CustomLearnHaxTheme extends LearnEraMixin(HaxMarketingTheme) {
   // server). Chapters have no element to go to until the browser reads the
   // page again; the gallery is only known to be there.
   __readPageMarkup(markup) {
-    const rest = String(markup)
-      .replace(/<!--[\s\S]*?-->/g, "")
-      .replace(/^\s*(?:<page-break\b[^>]*>\s*<\/page-break>\s*|<page-break\b[^>]*\/>\s*)*/i, "");
+    const rest = learnPageStart(String(markup));
     const opening = /^\s*<video-player\b([^>]*)>/i.exec(rest);
     if (!opening) {
       this._page = null;
@@ -161,13 +159,51 @@ class CustomLearnHaxTheme extends LearnEraMixin(HaxMarketingTheme) {
       video: attr("source"),
       track: attr("track"),
       chapters: Array.from(rest.matchAll(/<h2\b[^>]*>([\s\S]*?)<\/h2>/gi)).map((m) => ({
-        text: learnPageText(m[1].replace(/<[^>]*>/g, "")).trim(),
+        text: learnPageText(learnTagText(m[1])).trim(),
         el: null,
       })),
       gallery: /<media-image\b/i.test(rest) ? true : null,
     };
     this.hasStage = !!this._page.video;
   }
+}
+// the page from its first element that isn't a comment or a page-break
+// (HAXcms puts a page-break ahead of the page's own content)
+function learnPageStart(markup) {
+  let at = 0;
+  for (;;) {
+    while (at < markup.length && /\s/.test(markup[at])) at++;
+    if (markup.startsWith("<!--", at)) {
+      const end = markup.indexOf("-->", at + 4);
+      if (end === -1) return "";
+      at = end + 3;
+      continue;
+    }
+    if (/^<page-break\b/i.test(markup.slice(at, at + 12))) {
+      const opened = markup.indexOf(">", at);
+      if (opened === -1) return "";
+      if (markup[opened - 1] === "/") {
+        at = opened + 1;
+        continue;
+      }
+      const closed = markup.toLowerCase().indexOf("</page-break>", opened);
+      if (closed === -1) return "";
+      at = closed + "</page-break>".length;
+      continue;
+    }
+    return markup.slice(at);
+  }
+}
+// the text of a heading's markup: what is outside its tags
+function learnTagText(fragment) {
+  let out = "";
+  let inTag = false;
+  for (const ch of fragment) {
+    if (ch === "<") inTag = true;
+    else if (ch === ">") inTag = false;
+    else if (!inTag) out += ch;
+  }
+  return out;
 }
 // the text of an attribute value or a heading, with the entities HAX writes
 function learnPageText(value) {
