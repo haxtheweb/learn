@@ -4,7 +4,7 @@
  */
 import { html, css } from "@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElementTheme.js";
 import { DDD } from "@haxtheweb/d-d-d/d-d-d.js";
-import { LEARN_ERAS, LearnEraMixin, setLearnEra } from "./learn-era.js";
+import { LEARN_ERAS, LearnEraMixin, setLearnEra, learnErasReady } from "./learn-era.js";
 
 export class LearnEraSwitcher extends LearnEraMixin(DDD) {
   static get tag() {
@@ -77,6 +77,11 @@ export class LearnEraSwitcher extends LearnEraMixin(DDD) {
         }
       `,
     ];
+  }
+  constructor() {
+    super();
+    // each medium's name comes from the era registry once it loads
+    learnErasReady.then(() => this.requestUpdate());
   }
   render() {
     return html`
