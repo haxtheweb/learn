@@ -4,14 +4,32 @@
  */
 import { css } from "@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElementTheme.js";
 
+/**
+ * `registry` names the era in the Future Traveler's era registry
+ * (hax-network-bar/lib/hax-future-traveler-registry.js, haxtheweb/issues#3462)
+ * whose medium this period shows; its `medium` is read from there. `medium`
+ * here is the same text, used until the registry has loaded (or where the
+ * registry has no era for it yet, as with DVD).
+ */
 export const LEARN_ERAS = [
-  { id: "1800s", label: "1800s", medium: "Book", tagline: "A practical treatise on the making of web pages" },
-  { id: "1940s", label: "1940s", medium: "Radio", tagline: "On the air: the Learn HAX hour" },
-  { id: "1980s", label: "1980s", medium: "VHS", tagline: "Be kind, rewind: Learn HAX on tape" },
-  { id: "1990s", label: "1990s", medium: "DVD", tagline: "Now on disc, with special features" },
-  { id: "2000s", label: "2000s", medium: "Web 2.0", tagline: "Learn HAX (beta): tag it, embed it, share it" },
-  { id: "today", label: "Today", medium: "Web", tagline: "Tutorials for using and building HAX" },
+  { id: "1800s", label: "1800s", registry: "steam", medium: "Book", tagline: "A practical treatise on the making of web pages" },
+  { id: "1940s", label: "1940s", registry: "wartime", medium: "Radio broadcast", tagline: "On the air: the Learn HAX hour" },
+  { id: "1980s", label: "1980s", registry: "stripes", medium: "VHS tape", tagline: "Be kind, rewind: Learn HAX on tape" },
+  { id: "1990s", label: "1990s", registry: null, medium: "DVD", tagline: "Now on disc, with special features" },
+  { id: "2000s", label: "2000s", registry: "flash", medium: "Web cartoon", tagline: "Learn HAX (beta): tag it, embed it, share it" },
+  { id: "today", label: "Today", registry: "now", medium: "HAXsite", tagline: "Tutorials for using and building HAX" },
 ];
+// the registry is the source of each medium's name; loaded on its own so
+// Learn still works with a HAX release that doesn't have it yet
+export const learnErasReady = import("@haxtheweb/hax-network-bar/lib/hax-future-traveler-registry.js")
+  .then((m) => {
+    LEARN_ERAS.forEach((e) => {
+      const r = e.registry && m.HAX_TRAVELER_REGISTRY[e.registry];
+      if (r && r.medium) e.medium = r.medium;
+    });
+    globalThis.dispatchEvent(new CustomEvent("learn-eras-ready"));
+  })
+  .catch(() => {});
 const KEY = "learn-hax-era";
 const valid = (id) => LEARN_ERAS.some((e) => e.id === id);
 
