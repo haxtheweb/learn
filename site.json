@@ -50,7 +50,9 @@
                         "src": "files/learn-theme/sticker-creek-teal.svg",
                         "alt": "Future Traveler sticker, creek teal"
                     }
-                ]
+                ],
+                "eraPalette": true,
+                "remix": false
             },
             "regions": {
                 "header": [],
