@@ -33,8 +33,6 @@
             "name": "CustomLearnHaxTheme",
             "designSystem": "future-traveler",
             "variables": {
-                "network": "hax",
-                "networkCurrent": "learn",
                 "payoff": "Every era had its tools. This one's yours.",
                 "legal": "HAX is Apache-2.0, the whole stack. Founded at and backed by Penn State.",
                 "logos": [
