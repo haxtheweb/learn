@@ -110,6 +110,7 @@ export class LearnBanner extends LearnEraMixin(DDD) {
         }
         h1 {
           margin: 0;
+          overflow-wrap: anywhere;
           font-family: var(--learn-era-heading, var(--ddd-font-heading, var(--ddd-font-primary, sans-serif)));
           font-size: clamp(32px, 6vw, 64px);
           line-height: 1.05;
@@ -129,6 +130,10 @@ export class LearnBanner extends LearnEraMixin(DDD) {
           --future-traveler-size: 168px;
         }
         @media (max-width: 640px) {
+          /* a long title goes above the screen, not past the edge of the page */
+          .main {
+            flex-wrap: wrap;
+          }
           .screen,
           :host([home]) .screen {
             --future-traveler-size: 72px;
