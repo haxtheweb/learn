@@ -1,6 +1,6 @@
 {
   "name": "learn",
-  "version": "26.12.0",
+  "version": "26.12.2",
   "description": "Tutorials, reference, and onboarding for the HAX ecosystem.",
   "main": "index.html",
   "license": "Apache-2.0",
