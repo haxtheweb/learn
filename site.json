@@ -25,6 +25,18 @@
             "sameAs": [
                 "https://github.com/haxtheweb",
                 "https://github.com/haxtheweb/learn"
+            ],
+            "keywords": [
+                "Learn HAX",
+                "HAX tutorials",
+                "HAX editor",
+                "HAXcms",
+                "HAX block reference",
+                "import content into HAX",
+                "web publishing tutorials"
+            ],
+            "mcp": [
+                "https://mcp.hax.cloud/mcp"
             ]
         },
         "theme": {
