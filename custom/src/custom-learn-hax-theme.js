@@ -6,6 +6,7 @@
  * page's tutorial in the medium of the chosen period.
  */
 import { css, html } from "@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElementTheme.js";
+import { store } from "@haxtheweb/haxcms-elements/lib/core/haxcms-site-store.js";
 import { HaxMarketingTheme } from "@haxtheweb/hax-marketing-theme/hax-marketing-theme.js";
 import "./learn-banner.js";
 import "./learn-stage.js";
@@ -63,10 +64,11 @@ class CustomLearnHaxTheme extends LearnEraMixin(HaxMarketingTheme) {
       `,
     ];
   }
-  // the title band is the Learn band
+  // the title band is the Learn band; a page kept out of the menu (Privacy)
+  // is not in parts, so its title comes from the store
   renderHero(parts) {
     return html`<learn-banner
-      heading="${parts.active ? parts.active.title : ""}"
+      heading="${parts.active ? parts.active.title : store.activeTitle}"
       ?home="${parts.isHome}"
       crumb="${parts.parent ? parts.parent.title : ""}"
       crumb-href="${parts.parent ? parts.parent.slug : ""}"
