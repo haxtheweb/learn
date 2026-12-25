@@ -155,7 +155,7 @@ export class LearnBanner extends LearnEraMixin(DDD) {
         <div class="main">
           <div>
             ${this.crumb ? html`<p class="crumb"><a href="${this.crumbHref}">${this.crumb}</a> /</p>` : ""}
-            <h1>${this.heading}</h1>
+            ${this.heading ? html`<h1>${this.heading}</h1>` : ""}
           </div>
           <div class="screen ft-host" role="img" aria-label="The Future Traveler, drawn in the style of: ${drawn.label}">
             ${futureTraveler(skin.traveler)}
