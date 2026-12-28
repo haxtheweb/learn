@@ -1,0 +1,23 @@
+{
+  "lens": "Embohekopyahu",
+  "lensSay": "Embohekopyahu lente. Eporavo ko tutorial pehẽ oimeraẽva ndojoajuvéimava HAX ndive.",
+  "about": "Emoĩ tesapysoha. Learn-pe omoĩve lente Embohekopyahu: ehechauka tutorial pehẽ itujámava, upéi emokõi peteĩ prompt pull request-rã térã embojuruja peteĩ apañuãi (issue)",
+  "emptyTitle": "Ehechauka mba'épa itujáma",
+  "emptyHint": "Eporavo peteĩ paso, pantalla ra'ãnga, video térã tutorial pehẽ oimeraẽva ndojoajuvéimava HAX ndive. Peteĩteĩ reporavóva oñemoĩve ko'ápe.",
+  "problem": "Mba'épa itujáma",
+  "problemHelp": "Mba'épa ojapo ko'ág̃a HAX ha tutorial ndohechaukáiva.",
+  "fix": "Mba'épa he'i térã ohechaukava'erã ko'ág̃a (natekotevẽi)",
+  "note": "Ambue mba'e (natekotevẽi)",
+  "remove": "Embogue",
+  "copy": "Emokõi prompt",
+  "report": "Emombe'u",
+  "reportHelp": "Ombojuruja peteĩ apañuãi (issue) pyahu GitHub-pe opaite kóva oñemyanyhẽva reheve. Reikotevẽ peteĩ GitHub kuénta.",
+  "clear": "Eñepyrũjey",
+  "preview": "Prompt jehecha ypy",
+  "copied": "Prompt oñemokõima.",
+  "blocked": "Ko'ápe ndaikatúi oñemokõi. Prompt ojeporavóma iguýpe: emokõi upégui.",
+  "added": "Oñemoĩve: {kind}.",
+  "same": "Upe pehẽ oĩma tysýipe.",
+  "needs": "Ofalta gueteri: mba'épa itujáma, peteĩteĩ pehẽme.",
+  "video": "Peteĩ video: oñeg̃rava jey va'erãramo, emombe'u mba'épa iñambue."
+}

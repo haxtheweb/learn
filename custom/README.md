@@ -18,3 +18,7 @@ best practices. A watch is happening that will automatically build it for ES6 / 
 ## Building to ship
 
 To build to ship to all browsers that HAXcms supports, run `yarn run build`. Now you're good to go!
+
+## Translations
+
+What these elements show is translated: English is in the code (see `src/learn-words.js`) and `locales/<namespace>.<language>.json` has the other languages, with the same keys. An element shows the language of the page (`<html lang>`). Lessons, and the prompts and issues the goggles lens writes, stay in English.

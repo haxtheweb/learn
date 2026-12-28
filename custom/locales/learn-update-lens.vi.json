@@ -1,0 +1,23 @@
+{
+  "lens": "Cập nhật",
+  "lensSay": "Lăng kính Cập nhật. Chọn bất kỳ phần nào của bài hướng dẫn không còn đúng với HAX.",
+  "about": "Đeo kính vào. Trên Learn, kính có thêm lăng kính Cập nhật: chỉ vào những phần đã lỗi thời của bài hướng dẫn, rồi sao chép lời nhắc cho một pull request hoặc mở một issue",
+  "emptyTitle": "Chỉ vào phần đã lỗi thời",
+  "emptyHint": "Chọn một bước, một ảnh chụp màn hình, video hoặc bất kỳ phần nào của bài hướng dẫn không còn đúng với HAX. Mỗi phần bạn chọn sẽ được thêm vào đây.",
+  "problem": "Phần nào đã lỗi thời",
+  "problemHelp": "HAX hiện làm gì mà bài hướng dẫn chưa thể hiện.",
+  "fix": "Bây giờ nên viết hoặc hiển thị gì (không bắt buộc)",
+  "note": "Điều khác (không bắt buộc)",
+  "remove": "Xóa",
+  "copy": "Sao chép lời nhắc",
+  "report": "Báo cáo",
+  "reportHelp": "Mở một issue mới trên GitHub với toàn bộ nội dung này đã điền sẵn. Bạn cần có tài khoản GitHub.",
+  "clear": "Bắt đầu lại",
+  "preview": "Xem trước lời nhắc",
+  "copied": "Đã sao chép lời nhắc.",
+  "blocked": "Việc sao chép bị chặn ở đây. Lời nhắc đã được chọn sẵn bên dưới: hãy sao chép từ đó.",
+  "added": "Đã thêm {kind}.",
+  "same": "Phần đó đã có trong danh sách.",
+  "needs": "Còn thiếu: điều gì đã lỗi thời, cho từng phần.",
+  "video": "Video: nếu cần quay lại, hãy nói điều gì đã thay đổi."
+}

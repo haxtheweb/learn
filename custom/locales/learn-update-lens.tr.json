@@ -1,0 +1,23 @@
+{
+  "lens": "Güncelle",
+  "lensSay": "Güncelleme merceği. Bu eğitimin HAX ile artık uyuşmayan herhangi bir bölümünü seçin.",
+  "about": "Gözlükleri takın. Learn'de Güncelleme merceğini eklerler: eğitimin güncelliğini yitirmiş bölümlerini gösterin, sonra bir çekme isteği için istem kopyalayın veya bir sorun kaydı açın",
+  "emptyTitle": "Güncel olmayanı gösterin",
+  "emptyHint": "HAX ile artık uyuşmayan bir adımı, ekran görüntüsünü, videoyu veya eğitimin herhangi bir bölümünü seçin. Seçtiğiniz her biri buraya eklenir.",
+  "problem": "Güncel olmayan ne",
+  "problemHelp": "HAX'ın artık yaptığı ama eğitimin göstermediği şey.",
+  "fix": "Artık ne söylemesi veya göstermesi gerektiği (isteğe bağlı)",
+  "note": "Başka bir şey (isteğe bağlı)",
+  "remove": "Kaldır",
+  "copy": "İstemi kopyala",
+  "report": "Bildir",
+  "reportHelp": "GitHub'da tüm bunlar doldurulmuş yeni bir sorun kaydı açar. GitHub hesabı gerekir.",
+  "clear": "Baştan başla",
+  "preview": "İstem önizlemesi",
+  "copied": "İstem kopyalandı.",
+  "blocked": "Burada kopyalama engellenmiş. İstem aşağıda seçili: oradan kopyalayın.",
+  "added": "{kind} eklendi.",
+  "same": "Bu bölüm zaten listede.",
+  "needs": "Hâlâ gerekli: her bölüm için neyin güncel olmadığı.",
+  "video": "Video: yeniden kaydedilmesi gerekiyorsa neyin değiştiğini yazın."
+}

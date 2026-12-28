@@ -1,0 +1,23 @@
+{
+  "lens": "Dagfør",
+  "lensSay": "Dagføringarlinsan. Vel ein og hvønn part av hesi vegleiðingini, sum ikki longur samsvarar við HAX.",
+  "about": "Tak brillurnar á. Á Learn leggja tær Dagfør-linsuna afturat: peika á partarnar av einari vegleiðing, sum eru úreldir, og avrita síðan boð til ein pull request ella stovna eitt issue",
+  "emptyTitle": "Peika á tað, sum er úrelt",
+  "emptyHint": "Vel eitt stig, eina skíggjamynd, sjónbandið ella ein annan part av einari vegleiðing, sum ikki longur samsvarar við HAX. Hvør partur, tú velur, verður lagdur afturat her.",
+  "problem": "Hvat er úrelt",
+  "problemHelp": "Hvat HAX ger nú, sum vegleiðingin ikki vísir.",
+  "fix": "Hvat hon átti at sagt ella víst nú (valfrítt)",
+  "note": "Nakað annað (valfrítt)",
+  "remove": "Tak burtur",
+  "copy": "Avrita boð",
+  "report": "Boða frá tí",
+  "reportHelp": "Letur eitt nýtt issue upp á GitHub við øllum hesum útfyltum. Tær tørvar eina GitHub-konto.",
+  "clear": "Byrja av nýggjum",
+  "preview": "Forsýning av boðunum",
+  "copied": "Boðini avritað.",
+  "blocked": "Avriting er forðað her. Boðini eru vald niðanfyri: avrita tey haðani.",
+  "added": "Lagt afturat: {kind}.",
+  "same": "Hesin parturin er longu á listanum.",
+  "needs": "Enn tørvar: hvat er úrelt, fyri hvønn part.",
+  "video": "Eitt sjónband: um tað má takast upp av nýggjum, so sig, hvat er broytt."
+}

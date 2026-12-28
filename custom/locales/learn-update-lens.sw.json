@@ -1,0 +1,23 @@
+{
+  "lens": "Sasisha",
+  "lensSay": "Lenzi ya Sasisha. Chagua sehemu yoyote ya mafunzo haya ambayo hailingani tena na HAX.",
+  "about": "Vaa miwani. Kwenye Learn inaongeza lenzi ya Sasisha: onyesha sehemu za mafunzo zilizopitwa na wakati, kisha nakili maelekezo kwa ombi la pull au fungua suala",
+  "emptyTitle": "Onyesha kilichopitwa na wakati",
+  "emptyHint": "Chagua hatua, picha ya skrini, video au sehemu yoyote ya mafunzo ambayo hailingani tena na HAX. Kila unayochagua inaongezwa hapa.",
+  "problem": "Kilichopitwa na wakati",
+  "problemHelp": "Kile HAX inafanya sasa ambacho mafunzo hayaonyeshi.",
+  "fix": "Kile yanapaswa kusema au kuonyesha sasa (hiari)",
+  "note": "Kitu kingine chochote (hiari)",
+  "remove": "Ondoa",
+  "copy": "Nakili maelekezo",
+  "report": "Ripoti",
+  "reportHelp": "Inafungua suala jipya kwenye GitHub likiwa na haya yote yamejazwa. Unahitaji akaunti ya GitHub.",
+  "clear": "Anza upya",
+  "preview": "Hakikisho la maelekezo",
+  "copied": "Maelekezo yamenakiliwa.",
+  "blocked": "Kunakili kumezuiwa hapa. Maelekezo yamechaguliwa hapa chini: yanakili kutoka hapo.",
+  "added": "{kind} imeongezwa.",
+  "same": "Sehemu hiyo tayari iko kwenye orodha.",
+  "needs": "Bado kinahitajika: kilichopitwa na wakati, kwa kila sehemu.",
+  "video": "Video: ikihitaji kurekodiwa tena, eleza kilichobadilika."
+}

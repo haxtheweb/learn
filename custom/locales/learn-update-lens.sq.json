@@ -1,0 +1,23 @@
+{
+  "lens": "Përditëso",
+  "lensSay": "Lentja e përditësimit. Zgjidhni çdo pjesë të këtij tutoriali që nuk përputhet më me HAX.",
+  "about": "Vendosni syzet. Në Learn ato shtojnë lenten Përditëso: tregoni pjesët e vjetruara të një tutoriali, pastaj kopjoni një kërkesë për një pull request ose hapni një issue",
+  "emptyTitle": "Tregoni çfarë është vjetruar",
+  "emptyHint": "Zgjidhni një hap, një pamje ekrani, videon ose çdo pjesë të një tutoriali që nuk përputhet më me HAX. Çdo pjesë që zgjidhni shtohet këtu.",
+  "problem": "Çfarë është vjetruar",
+  "problemHelp": "Çfarë bën HAX tani që tutoriali nuk e tregon.",
+  "fix": "Çfarë duhet të thotë ose të tregojë tani (opsionale)",
+  "note": "Diçka tjetër (opsionale)",
+  "remove": "Hiq",
+  "copy": "Kopjo kërkesën",
+  "report": "Raportoje",
+  "reportHelp": "Hap një issue të ri në GitHub me të gjitha këto të plotësuara. Ju duhet një llogari GitHub.",
+  "clear": "Fillo nga e para",
+  "preview": "Parapamja e kërkesës",
+  "copied": "Kërkesa u kopjua.",
+  "blocked": "Kopjimi është i bllokuar këtu. Kërkesa është e zgjedhur më poshtë: kopjojeni prej andej.",
+  "added": "U shtua: {kind}.",
+  "same": "Kjo pjesë është tashmë në listë.",
+  "needs": "Ende nevojitet: çfarë është vjetruar, për çdo pjesë.",
+  "video": "Një video: nëse duhet regjistruar përsëri, tregoni çfarë ka ndryshuar."
+}

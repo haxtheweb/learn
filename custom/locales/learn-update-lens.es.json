@@ -1,0 +1,23 @@
+{
+  "lens": "Actualizar",
+  "lensSay": "Lente Actualizar. Selecciona cualquier parte de este tutorial que ya no coincida con HAX.",
+  "about": "Ponte las gafas. En Learn añaden la lente Actualizar: señala las partes desactualizadas de un tutorial y luego copia una indicación para un pull request o abre una incidencia",
+  "emptyTitle": "Señala lo que está desactualizado",
+  "emptyHint": "Selecciona un paso, una captura de pantalla, el video o cualquier parte de un tutorial que ya no coincida con HAX. Cada uno que selecciones se añade aquí.",
+  "problem": "Qué está desactualizado",
+  "problemHelp": "Lo que HAX hace ahora y el tutorial no muestra.",
+  "fix": "Lo que debería decir o mostrar ahora (opcional)",
+  "note": "Algo más (opcional)",
+  "remove": "Quitar",
+  "copy": "Copiar indicación",
+  "report": "Informar",
+  "reportHelp": "Abre una incidencia nueva en GitHub con todo esto ya rellenado. Necesitas una cuenta de GitHub.",
+  "clear": "Empezar de nuevo",
+  "preview": "Vista previa de la indicación",
+  "copied": "Indicación copiada.",
+  "blocked": "Aquí no se permite copiar. La indicación está seleccionada abajo: cópiala desde ahí.",
+  "added": "{kind}: añadido.",
+  "same": "Esa parte ya está en la lista.",
+  "needs": "Falta todavía: qué está desactualizado, en cada parte.",
+  "video": "Un video: si hay que volver a grabarlo, di qué ha cambiado."
+}

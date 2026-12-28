@@ -1,0 +1,23 @@
+{
+  "lens": "Diweddaru",
+  "lensSay": "Lens Diweddaru. Dewiswch unrhyw ran o'r tiwtorial hwn nad yw bellach yn cyfateb i HAX.",
+  "about": "Gwisgwch y gogls. Ar Learn maen nhw'n ychwanegu'r lens Diweddaru: pwyntiwch at y rhannau o diwtorial sydd wedi dyddio, yna copïwch anogwr ar gyfer pull request neu agorwch issue",
+  "emptyTitle": "Pwyntiwch at yr hyn sydd wedi dyddio",
+  "emptyHint": "Dewiswch gam, ciplun, y fideo neu unrhyw ran o diwtorial nad yw bellach yn cyfateb i HAX. Mae pob un a ddewiswch yn cael ei ychwanegu yma.",
+  "problem": "Beth sydd wedi dyddio",
+  "problemHelp": "Beth mae HAX yn ei wneud nawr nad yw'r tiwtorial yn ei ddangos.",
+  "fix": "Beth ddylai ei ddweud neu ei ddangos nawr (dewisol)",
+  "note": "Unrhyw beth arall (dewisol)",
+  "remove": "Tynnu",
+  "copy": "Copïo'r anogwr",
+  "report": "Rhoi gwybod",
+  "reportHelp": "Yn agor issue newydd ar GitHub gyda hyn i gyd wedi'i lenwi. Mae angen cyfrif GitHub arnoch.",
+  "clear": "Dechrau eto",
+  "preview": "Rhagolwg o'r anogwr",
+  "copied": "Anogwr wedi'i gopïo.",
+  "blocked": "Mae copïo wedi'i rwystro yma. Mae'r anogwr wedi'i ddewis isod: copïwch ef o'r fan honno.",
+  "added": "{kind} wedi'i ychwanegu.",
+  "same": "Mae'r rhan honno ar y rhestr yn barod.",
+  "needs": "Angen o hyd: beth sydd wedi dyddio, ar gyfer pob rhan.",
+  "video": "Fideo: os oes angen ei recordio eto, dywedwch beth newidiodd."
+}

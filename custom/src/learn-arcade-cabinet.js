@@ -6,17 +6,19 @@
 import { html, css } from "@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElementTheme.js";
 import { DDD } from "@haxtheweb/d-d-d/d-d-d.js";
 import { LearnEraMixin, learnEraStyles } from "./learn-era.js";
+import { LearnWordsMixin } from "./learn-words.js";
 
+// each period's name for it, in learn-words.js
 const ROOM = {
-  "1800s": "Parlour amusement",
-  "1940s": "Penny arcade",
-  "1980s": "Arcade cabinet",
-  "1990s": "Console demo kiosk",
-  "2000s": "Browser game",
-  today: "Concept game",
+  "1800s": "roomParlour",
+  "1940s": "roomPenny",
+  "1980s": "roomArcade",
+  "1990s": "roomKiosk",
+  "2000s": "roomBrowser",
+  today: "roomConcept",
 };
 
-export class LearnArcadeCabinet extends LearnEraMixin(DDD) {
+export class LearnArcadeCabinet extends LearnWordsMixin(LearnEraMixin(DDD)) {
   static get tag() {
     return "learn-arcade-cabinet";
   }
@@ -100,7 +102,7 @@ export class LearnArcadeCabinet extends LearnEraMixin(DDD) {
     return html`
       <div class="cab">
         <div class="marquee">
-          <p class="room">${ROOM[this.era] || ROOM.today}</p>
+          <p class="room">${this.t[ROOM[this.era] || ROOM.today]}</p>
           <h2>${this.marquee}</h2>
         </div>
         ${this.teaches ? html`<p class="teaches">${this.teaches}</p>` : ""}

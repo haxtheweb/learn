@@ -1,0 +1,23 @@
+{
+  "lens": "I-update",
+  "lensSay": "Update lens. Piliin ang anumang bahagi ng tutorial na ito na hindi na tugma sa HAX.",
+  "about": "Isuot ang goggles. Sa Learn, idinadagdag nito ang Update lens: ituro ang mga bahagi ng tutorial na luma na, saka kumopya ng prompt para sa pull request o magbukas ng issue",
+  "emptyTitle": "Ituro ang luma na",
+  "emptyHint": "Pumili ng hakbang, screenshot, video o anumang bahagi ng tutorial na hindi na tugma sa HAX. Idinadagdag dito ang bawat pipiliin mo.",
+  "problem": "Ano ang luma na",
+  "problemHelp": "Ang ginagawa na ng HAX ngayon na hindi ipinapakita ng tutorial.",
+  "fix": "Ang dapat na nitong sabihin o ipakita (opsyonal)",
+  "note": "Iba pa (opsyonal)",
+  "remove": "Alisin",
+  "copy": "Kopyahin ang prompt",
+  "report": "I-report ito",
+  "reportHelp": "Nagbubukas ng bagong issue sa GitHub na may laman na ng lahat ng ito. Kailangan mo ng GitHub account.",
+  "clear": "Magsimulang muli",
+  "preview": "Preview ng prompt",
+  "copied": "Nakopya ang prompt.",
+  "blocked": "Naka-block ang pagkopya rito. Napili na sa ibaba ang prompt: kopyahin ito mula roon.",
+  "added": "Naidagdag ang {kind}.",
+  "same": "Nasa listahan na ang bahaging iyon.",
+  "needs": "Kailangan pa: kung ano ang luma na, para sa bawat bahagi.",
+  "video": "Video: kung kailangan itong i-record muli, sabihin kung ano ang nagbago."
+}

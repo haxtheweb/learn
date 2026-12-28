@@ -1,0 +1,23 @@
+{
+  "lens": "Hoʻohou",
+  "lensSay": "Aniani hoʻohou. E koho i kekahi ʻāpana o kēia aʻo ʻaʻole e kūlike hou ana me HAX.",
+  "about": "E komo i nā makaaniani. Ma Learn, hoʻohui lākou i ke aniani Hoʻohou: e kuhikuhi i nā ʻāpana kahiko o kahi aʻo, a laila e kope i koi no kahi noi huki a i ʻole e wehe i kahi pilikia",
+  "emptyTitle": "E kuhikuhi i ka mea kahiko",
+  "emptyHint": "E koho i kahi ʻanuʻu, kiʻi pale, ka wikiō a i ʻole kekahi ʻāpana o kahi aʻo ʻaʻole e kūlike hou ana me HAX. Hoʻohui ʻia kēlā me kēia mea āu e koho ai ma ʻaneʻi.",
+  "problem": "Ka mea kahiko",
+  "problemHelp": "Ka mea a HAX e hana nei i kēia manawa ʻaʻole i hōʻike ʻia ma ke aʻo.",
+  "fix": "Ka mea e pono e ʻōlelo a hōʻike ʻia i kēia manawa (koho)",
+  "note": "Nā mea ʻē aʻe (koho)",
+  "remove": "Holoi",
+  "copy": "E kope i ke koi",
+  "report": "Hōʻike aku",
+  "reportHelp": "Wehe i kahi pilikia hou ma GitHub me kēia mau mea a pau i hoʻopiha ʻia. Pono ʻoe i moʻokāki GitHub.",
+  "clear": "Hoʻomaka hou",
+  "preview": "Nānā mua i ke koi",
+  "copied": "Ua kope ʻia ke koi.",
+  "blocked": "Ua keakea ʻia ke kope ʻana ma ʻaneʻi. Ua koho ʻia ke koi ma lalo: e kope mai laila.",
+  "added": "Ua hoʻohui ʻia {kind}.",
+  "same": "Aia mua kēlā ʻāpana ma ka papa inoa.",
+  "needs": "Pono mau: ka mea kahiko, no kēlā me kēia ʻāpana.",
+  "video": "He wikiō: inā pono e hoʻopaʻa hou, e haʻi i ka mea i loli."
+}

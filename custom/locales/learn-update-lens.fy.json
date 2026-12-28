@@ -1,0 +1,23 @@
+{
+  "lens": "Bywurkje",
+  "lensSay": "Bywurklins. Selektearje in part fan dizze útlis dat net mear by HAX past.",
+  "about": "Set de stofbril op. Op Learn foeget dy de Bywurklins ta: wiis de ferâldere parten fan in útlis oan en kopiearje dan in prompt foar in pull request of iepenje in issue",
+  "emptyTitle": "Wiis oan wat ferâldere is",
+  "emptyHint": "Selektearje in stap, in skermôfdruk, de fideo of in oar part fan in útlis dat net mear by HAX past. Alles wat jo selektearje, wurdt hjir tafoege.",
+  "problem": "Wat ferâldere is",
+  "problemHelp": "Wat HAX no docht en de útlis net sjen lit.",
+  "fix": "Wat der no stean of te sjen wêze moat (opsjoneel)",
+  "note": "Fierder noch wat (opsjoneel)",
+  "remove": "Fuortsmite",
+  "copy": "Prompt kopiearje",
+  "report": "Melde",
+  "reportHelp": "Iepenet in nij issue op GitHub mei dit alles al ynfolle. Jo hawwe in GitHub-account nedich.",
+  "clear": "Opnij begjinne",
+  "preview": "Foarbyld fan de prompt",
+  "copied": "Prompt kopiearre.",
+  "blocked": "Kopiearjen is hjir blokkearre. De prompt is hjirûnder selektearre: kopiearje him dêrwei.",
+  "added": "{kind} tafoege.",
+  "same": "Dat part stiet al op de list.",
+  "needs": "Noch nedich: wat ferâldere is, foar elk part.",
+  "video": "In fideo: as dy opnij opnommen wurde moat, fertel dan wat der feroare is."
+}

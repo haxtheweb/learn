@@ -14,6 +14,8 @@
  * the published packages have the site lens (haxcms-goggles-site.js), so the
  * rest of this site's code runs either way.
  */
+import { fill, lensWords, translatePanel } from "./learn-words.js";
+
 export const LEARN_FORMAT = "learn-edit/1";
 const SITE = "https://learn.hax.cloud/";
 const ISSUES = "https://github.com/haxtheweb/issues/issues/new";
@@ -203,7 +205,7 @@ function definePanel(P) {
   class LearnUpdatePanel extends HaxcmsGogglesPanel {
     constructor() {
       super();
-      this.t = { ...this.t, ...T };
+      translatePanel(this, "learn-update-lens", T);
       this._peek = "";
       this._changed = () => this.requestUpdate();
     }
@@ -402,7 +404,7 @@ async function load() {
   const S = both[1];
   definePanel(P);
   return {
-    sayText: T.lensSay,
+    sayText: words.t.lensSay,
     pick(path) {
       const el = S.pageBlock(path);
       if (!el) return null;
@@ -414,20 +416,25 @@ async function load() {
       const added = State.add({ page: S.currentPage(SITE), block });
       const panel = globalThis.document.querySelector("learn-update-panel");
       if (panel) {
-        panel.said(added ? T.added.replace("{kind}", block.kind) : T.same);
+        panel.said(added ? fill(words.t.added, { kind: block.kind }) : words.t.same);
       }
     },
     panel: "learn-update-panel",
   };
 }
 
+const words = lensWords("learn-update-lens", T);
 import("@haxtheweb/haxcms-elements/lib/core/ui/haxcms-goggles-site.js")
   .then((m) =>
     m.siteLens({
       id: "update",
-      text: T.lens,
+      get text() {
+        return words.t.lens;
+      },
       icon: "icons:update",
-      about: T.about,
+      get about() {
+        return words.t.about;
+      },
       load,
     }),
   )

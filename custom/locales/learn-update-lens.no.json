@@ -1,0 +1,23 @@
+{
+  "lens": "Oppdater",
+  "lensSay": "Oppdateringslinsen. Velg en del av denne veiledningen som ikke lenger stemmer med HAX.",
+  "about": "Ta på brillene. På Learn får du da linsen Oppdater: pek på de delene av en veiledning som er utdatert, og kopier en prompt til en pull request eller opprett en sak",
+  "emptyTitle": "Pek på det som er utdatert",
+  "emptyHint": "Velg et trinn, et skjermbilde, videoen eller en annen del av en veiledning som ikke lenger stemmer med HAX. Alt du velger, legges til her.",
+  "problem": "Hva som er utdatert",
+  "problemHelp": "Det HAX gjør nå, som veiledningen ikke viser.",
+  "fix": "Hva den burde si eller vise nå (valgfritt)",
+  "note": "Noe annet (valgfritt)",
+  "remove": "Fjern",
+  "copy": "Kopier prompt",
+  "report": "Rapporter det",
+  "reportHelp": "Åpner en ny sak på GitHub med alt dette utfylt. Du trenger en GitHub-konto.",
+  "clear": "Start på nytt",
+  "preview": "Forhåndsvisning av prompten",
+  "copied": "Prompten er kopiert.",
+  "blocked": "Kopiering er blokkert her. Prompten er markert nedenfor: kopier den derfra.",
+  "added": "{kind} lagt til.",
+  "same": "Den delen står allerede på listen.",
+  "needs": "Mangler fortsatt: hva som er utdatert, for hver del.",
+  "video": "En video: hvis den må spilles inn på nytt, skriv hva som er endret."
+}

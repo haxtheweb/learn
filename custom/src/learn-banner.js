@@ -10,8 +10,9 @@ import { HAX_NETWORK, haxNetworkGlyph, HaxNetworkGlyphStyles } from "@haxtheweb/
 import { futureTraveler, HaxFutureTravelerStyles, HAX_TRAVELER_ERAS } from "@haxtheweb/hax-network-bar/lib/hax-future-traveler.js";
 import "./learn-era-switcher.js";
 import { LearnEraMixin, LEARN_ERA_SKINS } from "./learn-era.js";
+import { LearnWordsMixin, fill } from "./learn-words.js";
 
-export class LearnBanner extends LearnEraMixin(DDD) {
+export class LearnBanner extends LearnWordsMixin(LearnEraMixin(DDD)) {
   static get tag() {
     return "learn-banner";
   }
@@ -157,7 +158,7 @@ export class LearnBanner extends LearnEraMixin(DDD) {
             ${this.crumb ? html`<p class="crumb"><a href="${this.crumbHref}">${this.crumb}</a> /</p>` : ""}
             ${this.heading ? html`<h1>${this.heading}</h1>` : ""}
           </div>
-          <div class="screen ft-host" role="img" aria-label="The Future Traveler, drawn in the style of: ${drawn.label}">
+          <div class="screen ft-host" role="img" aria-label="${fill(this.t.traveler, { style: drawn.label })}">
             ${futureTraveler(skin.traveler)}
           </div>
         </div>

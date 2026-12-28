@@ -1,0 +1,23 @@
+{
+  "lens": "Update",
+  "lensSay": "Update lens. Select any part of this tutorial that no longer matches HAX.",
+  "about": "Put on the goggles. On Learn they add the Update lens: point at the parts of a tutorial that are out of date, then copy a prompt for a pull request or open an issue",
+  "emptyTitle": "Point at what is out of date",
+  "emptyHint": "Select a step, a screenshot, the video or any part of a tutorial that no longer matches HAX. Each one you select is added here.",
+  "problem": "What is out of date",
+  "problemHelp": "What HAX does now that the tutorial does not show.",
+  "fix": "What it should say or show now (optional)",
+  "note": "Anything else (optional)",
+  "remove": "Remove",
+  "copy": "Copy prompt",
+  "report": "Report it",
+  "reportHelp": "Opens a new issue on GitHub with all of this filled in. You need a GitHub account.",
+  "clear": "Start over",
+  "preview": "Prompt preview",
+  "copied": "Prompt copied.",
+  "blocked": "Copying is blocked here. The prompt is selected below: copy it from there.",
+  "added": "{kind} added.",
+  "same": "That part is already on the list.",
+  "needs": "Still needed: what is out of date, for each part.",
+  "video": "A video: if it needs recording again, say what changed."
+}

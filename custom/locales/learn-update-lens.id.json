@@ -1,0 +1,23 @@
+{
+  "lens": "Perbarui",
+  "lensSay": "Lensa Perbarui. Pilih bagian mana pun dari tutorial ini yang tidak lagi sesuai dengan HAX.",
+  "about": "Pakai kacamata. Di Learn, ia menambahkan lensa Perbarui: tunjuk bagian tutorial yang sudah usang, lalu salin prompt untuk pull request atau buka issue",
+  "emptyTitle": "Tunjuk yang sudah usang",
+  "emptyHint": "Pilih sebuah langkah, tangkapan layar, video, atau bagian mana pun dari tutorial yang tidak lagi sesuai dengan HAX. Setiap yang Anda pilih ditambahkan di sini.",
+  "problem": "Apa yang usang",
+  "problemHelp": "Apa yang kini dilakukan HAX tetapi tidak ditunjukkan tutorial.",
+  "fix": "Apa yang seharusnya dikatakan atau ditampilkan sekarang (opsional)",
+  "note": "Hal lain (opsional)",
+  "remove": "Hapus",
+  "copy": "Salin prompt",
+  "report": "Laporkan",
+  "reportHelp": "Membuka issue baru di GitHub dengan semua ini sudah terisi. Anda memerlukan akun GitHub.",
+  "clear": "Mulai lagi",
+  "preview": "Pratinjau prompt",
+  "copied": "Prompt disalin.",
+  "blocked": "Penyalinan diblokir di sini. Prompt sudah diseleksi di bawah: salin dari sana.",
+  "added": "{kind} ditambahkan.",
+  "same": "Bagian itu sudah ada di daftar.",
+  "needs": "Masih diperlukan: apa yang usang, untuk setiap bagian.",
+  "video": "Video: jika perlu direkam ulang, jelaskan apa yang berubah."
+}

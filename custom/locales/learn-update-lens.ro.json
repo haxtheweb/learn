@@ -1,0 +1,23 @@
+{
+  "lens": "Actualizează",
+  "lensSay": "Lentila de actualizare. Selectează orice parte a acestui tutorial care nu mai corespunde cu HAX.",
+  "about": "Pune-ți ochelarii. Pe Learn ei adaugă lentila de actualizare: indică părțile depășite ale unui tutorial, apoi copiază un prompt pentru un pull request sau deschide un issue",
+  "emptyTitle": "Indică ce este depășit",
+  "emptyHint": "Selectează un pas, o captură de ecran, videoclipul sau orice parte a unui tutorial care nu mai corespunde cu HAX. Tot ce selectezi se adaugă aici.",
+  "problem": "Ce este depășit",
+  "problemHelp": "Ce face HAX acum și tutorialul nu arată.",
+  "fix": "Ce ar trebui să spună sau să arate acum (opțional)",
+  "note": "Altceva (opțional)",
+  "remove": "Elimină",
+  "copy": "Copiază promptul",
+  "report": "Raportează",
+  "reportHelp": "Deschide un issue nou pe GitHub cu toate acestea completate. Ai nevoie de un cont GitHub.",
+  "clear": "Începe din nou",
+  "preview": "Previzualizarea promptului",
+  "copied": "Promptul a fost copiat.",
+  "blocked": "Copierea este blocată aici. Promptul este selectat mai jos: copiază-l de acolo.",
+  "added": "S-a adăugat: {kind}.",
+  "same": "Partea aceea este deja în listă.",
+  "needs": "Mai trebuie completat, pentru fiecare parte, ce este depășit.",
+  "video": "Un videoclip: dacă trebuie înregistrat din nou, spune ce s-a schimbat."
+}

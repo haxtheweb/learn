@@ -9,8 +9,9 @@ import { DDD } from "@haxtheweb/d-d-d/d-d-d.js";
 import { vhsBlogCase } from "@haxtheweb/vhs-blog-theme/lib/vhs-blog-case.js";
 import "@haxtheweb/vhs-blog-theme/lib/vhs-blog-cover.js";
 import { LearnEraMixin, learnEraStyles } from "./learn-era.js";
+import { LearnWordsMixin, fill } from "./learn-words.js";
 
-export class LearnShelf extends LearnEraMixin(DDD) {
+export class LearnShelf extends LearnWordsMixin(LearnEraMixin(DDD)) {
   static get tag() {
     return "learn-shelf";
   }
@@ -289,7 +290,7 @@ export class LearnShelf extends LearnEraMixin(DDD) {
   art(item, i) {
     switch (this.era) {
       case "1940s":
-        return html`<span class="art">${7 + Math.floor(i / 2)}:${i % 2 ? "30" : "00"} PM</span>`;
+        return html`<span class="art">${fill(this.t.evening, { time: 7 + Math.floor(i / 2) + ":" + (i % 2 ? "30" : "00") })}</span>`;
       case "1980s":
         return html`<span class="art"
           ><vhs-blog-cover
@@ -298,9 +299,9 @@ export class LearnShelf extends LearnEraMixin(DDD) {
           ></vhs-blog-cover
         ></span>`;
       case "1990s":
-        return html`<span class="art" aria-hidden="true">DISC ${i + 1}</span>`;
+        return html`<span class="art" aria-hidden="true">${fill(this.t.disc, { number: i + 1 })}</span>`;
       case "2000s":
-        return html`<span class="art">beta</span>`;
+        return html`<span class="art">${this.t.beta}</span>`;
       default:
         return "";
     }
@@ -309,7 +310,7 @@ export class LearnShelf extends LearnEraMixin(DDD) {
     return html`
       ${this.heading ? html`<h2>${this.heading}</h2>` : ""}
       ${this.items.length === 0
-        ? html`<p class="empty">Nothing on this shelf yet.</p>`
+        ? html`<p class="empty">${this.t.emptyShelf}</p>`
         : html`<ul>
             ${this.items.map((item, i) => {
               const c = vhsBlogCase(item.title);
@@ -317,7 +318,7 @@ export class LearnShelf extends LearnEraMixin(DDD) {
                 <a href="${item.slug}" style="--c-bg:${c.bg};--c-ink:${c.ink}">
                   ${this.art(item, i)}
                   <span class="title">${item.title}</span>
-<span class="meta">${this.boxset ? "Path" : "Page"}</span>
+<span class="meta">${this.boxset ? this.t.path : this.t.page}</span>
                 </a>
               </li>`;
             })}

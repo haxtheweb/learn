@@ -1,0 +1,23 @@
+{
+  "lens": "Aktualisieren",
+  "lensSay": "Aktualisierungs-Linse. Wähle jeden Teil dieses Tutorials aus, der nicht mehr zu HAX passt.",
+  "about": "Setz die Brille auf. In Learn fügt sie die Aktualisierungs-Linse hinzu: Zeig auf veraltete Teile eines Tutorials und kopiere dann einen Prompt für einen Pull Request oder eröffne ein Issue",
+  "emptyTitle": "Zeig auf das, was veraltet ist",
+  "emptyHint": "Wähle einen Schritt, einen Screenshot, das Video oder einen anderen Teil eines Tutorials aus, der nicht mehr zu HAX passt. Jede Auswahl wird hier hinzugefügt.",
+  "problem": "Was veraltet ist",
+  "problemHelp": "Was HAX jetzt macht und das Tutorial nicht zeigt.",
+  "fix": "Was dort jetzt stehen oder zu sehen sein sollte (optional)",
+  "note": "Sonst noch etwas (optional)",
+  "remove": "Entfernen",
+  "copy": "Prompt kopieren",
+  "report": "Melden",
+  "reportHelp": "Öffnet ein neues Issue auf GitHub, in dem all das schon eingetragen ist. Du brauchst ein GitHub-Konto.",
+  "clear": "Von vorn beginnen",
+  "preview": "Prompt-Vorschau",
+  "copied": "Prompt kopiert.",
+  "blocked": "Kopieren ist hier blockiert. Der Prompt unten ist markiert: Kopiere ihn von dort.",
+  "added": "{kind} hinzugefügt.",
+  "same": "Dieser Teil steht schon auf der Liste.",
+  "needs": "Es fehlt noch: was veraltet ist, für jeden Teil.",
+  "video": "Ein Video: Wenn es neu aufgenommen werden muss, beschreibe, was sich geändert hat."
+}

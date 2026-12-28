@@ -8,18 +8,20 @@ import { DDD } from "@haxtheweb/d-d-d/d-d-d.js";
 import "@haxtheweb/retro-tv/retro-tv.js";
 import "@haxtheweb/retro-tv/lib/programs/retro-tv-title-sequence.js";
 import { LearnEraMixin, learnEraStyles } from "./learn-era.js";
+import { LearnWordsMixin, fill } from "./learn-words.js";
 
 const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"];
+// each period's heading, in learn-words.js
 const HEADING = {
-  "1800s": "Table of contents",
-  "1940s": "Tonight on the Learn HAX hour",
-  "1980s": "TV guide",
-  "1990s": "Scene selection",
-  "2000s": "Most recent videos",
-  today: "Latest tutorials",
+  "1800s": "contents",
+  "1940s": "tonight",
+  "1980s": "guide",
+  "1990s": "scenes",
+  "2000s": "recent",
+  today: "latest",
 };
 
-export class LearnLatest extends LearnEraMixin(DDD) {
+export class LearnLatest extends LearnWordsMixin(LearnEraMixin(DDD)) {
   static get tag() {
     return "learn-latest";
   }
@@ -301,14 +303,14 @@ export class LearnLatest extends LearnEraMixin(DDD) {
     </ol>`;
   }
   render() {
-    const heading = html`<h2 id="h">${HEADING[this.era] || HEADING.today}</h2>`;
+    const heading = html`<h2 id="h">${this.t[HEADING[this.era] || HEADING.today]}</h2>`;
     switch (this.era) {
       case "1800s":
-        return html`<div class="box">${heading}${this.list((i) => "Chap. " + ROMAN[i])}</div>`;
+        return html`<div class="box">${heading}${this.list((i) => fill(this.t.chapter, { number: ROMAN[i] }))}</div>`;
       case "1940s":
         return html`<div class="radio">
           <div class="grille" aria-hidden="true"></div>
-          <div>${heading}${this.list((i) => 7 + Math.floor(i / 2) + ":" + (i % 2 ? "30" : "00") + " PM")}</div>
+          <div>${heading}${this.list((i) => fill(this.t.evening, { time: 7 + Math.floor(i / 2) + ":" + (i % 2 ? "30" : "00") }))}</div>
         </div>`;
       case "1980s": {
         const on = this.items[this.channel - 1];
@@ -331,7 +333,7 @@ export class LearnLatest extends LearnEraMixin(DDD) {
               )}
             </retro-tv>
             <p class="now" role="status">
-              ${on ? html`<a id="watch" href="${on.slug}">▶ Watch: ${on.title}</a>` : ""}
+              ${on ? html`<a id="watch" href="${on.slug}">▶ ${fill(this.t.watch, { title: on.title })}</a>` : ""}
             </p>
           </div>
           <div>
@@ -346,7 +348,7 @@ export class LearnLatest extends LearnEraMixin(DDD) {
                       aria-pressed="${this.channel === i + 1 ? "true" : "false"}"
                       @click="${() => this.shadowRoot.querySelector("retro-tv").tune(i + 1)}"
                     >
-                      <span class="ch">CH ${i + 1 < 10 ? "0" : ""}${i + 1}</span
+                      <span class="ch">${fill(this.t.channel, { number: (i + 1 < 10 ? "0" : "") + (i + 1) })}</span
                       ><span>${this.channel === i + 1 ? "✓ " : ""}${item.title}</span>
                     </button>
                   </li>`,
@@ -358,7 +360,7 @@ export class LearnLatest extends LearnEraMixin(DDD) {
       case "1990s":
         return html`<div class="disc">
           ${heading}
-          <p>Learn HAX, disc one. The newest scene is first.</p>
+          <p>${this.t.discOne}</p>
           ${this.list((i) => i + 1 + ".")}
         </div>`;
       case "2000s":

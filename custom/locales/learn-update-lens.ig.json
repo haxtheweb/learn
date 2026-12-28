@@ -1,0 +1,23 @@
+{
+  "lens": "Melite",
+  "lensSay": "Lenzị Melite. Họrọ akụkụ ọ bụla nke nkuzi a na-ekwekọghịzi na HAX.",
+  "about": "Yiri ugogbe anya ahụ. Na Learn ha na-agbakwunye lenzị Melite: tụọ aka n'akụkụ nkuzi ochiela, wee detuo ntụziaka maka pull request ma ọ bụ mepee issue",
+  "emptyTitle": "Tụọ aka n'ihe ochiela",
+  "emptyHint": "Họrọ nzọụkwụ, foto ihuenyo, vidiyo ma ọ bụ akụkụ ọ bụla nke nkuzi na-ekwekọghịzi na HAX. Nke ọ bụla ị họọrọ ga-agbakwunye ebe a.",
+  "problem": "Ihe ochiela",
+  "problemHelp": "Ihe HAX na-eme ugbu a nke nkuzi ahụ na-egosighị.",
+  "fix": "Ihe o kwesịrị ikwu ma ọ bụ gosi ugbu a (nhọrọ)",
+  "note": "Ihe ọ bụla ọzọ (nhọrọ)",
+  "remove": "Wepụ",
+  "copy": "Detuo ntụziaka",
+  "report": "Kọọ ya",
+  "reportHelp": "Na-emepe issue ọhụrụ na GitHub ejirila ihe a niile jupụta. Ị chọrọ akaụntụ GitHub.",
+  "clear": "Malite ọzọ",
+  "preview": "Nlele mbụ ntụziaka",
+  "copied": "Edetuola ntụziaka.",
+  "blocked": "Egbochiri idetu ihe ebe a. Ahọpụtara ntụziaka ahụ n'okpuru: detuo ya site ebe ahụ.",
+  "added": "Etinyere {kind}.",
+  "same": "Akụkụ ahụ adịlarị na ndepụta.",
+  "needs": "A ka chọrọ: ihe ochiela, maka akụkụ ọ bụla.",
+  "video": "Vidiyo: ọ bụrụ na ọ chọrọ idekọ ọzọ, kwuo ihe gbanwere."
+}

@@ -1,0 +1,23 @@
+{
+  "lens": "Frissítés",
+  "lensSay": "Frissítés lencse. Jelölje ki az oktatóanyag bármely részét, amely már nem egyezik a HAX működésével.",
+  "about": "Vegye fel a szemüveget. A Learn oldalon ez a Frissítés lencsét adja hozzá: mutasson rá az oktatóanyag elavult részeire, majd másoljon promptot egy pull requesthez, vagy nyisson hibajegyet",
+  "emptyTitle": "Mutasson rá arra, ami elavult",
+  "emptyHint": "Jelöljön ki egy lépést, képernyőképet, a videót vagy az oktatóanyag bármely részét, amely már nem egyezik a HAX működésével. Minden kijelölt elem ide kerül.",
+  "problem": "Mi elavult",
+  "problemHelp": "Amit a HAX most tesz, de az oktatóanyag nem mutat.",
+  "fix": "Mit kellene most mondania vagy mutatnia (nem kötelező)",
+  "note": "Bármi egyéb (nem kötelező)",
+  "remove": "Eltávolítás",
+  "copy": "Prompt másolása",
+  "report": "Bejelentés",
+  "reportHelp": "Új hibajegyet nyit a GitHubon, mindezzel kitöltve. GitHub-fiók szükséges.",
+  "clear": "Újrakezdés",
+  "preview": "Prompt előnézete",
+  "copied": "A prompt a vágólapra került.",
+  "blocked": "A másolás itt le van tiltva. A prompt alább ki van jelölve: onnan másolja ki.",
+  "added": "Hozzáadva: {kind}.",
+  "same": "Ez a rész már szerepel a listán.",
+  "needs": "Még szükséges: minden résznél, hogy mi elavult.",
+  "video": "Videó: ha újra fel kell venni, írja le, mi változott."
+}

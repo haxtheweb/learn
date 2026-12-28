@@ -1,0 +1,23 @@
+{
+  "lens": "Atnaujinti",
+  "lensSay": "Lęšis „Atnaujinti“. Pasirinkite bet kurią šios pamokos dalį, kuri nebeatitinka HAX.",
+  "about": "Užsidėkite akinius. Learn svetainėje jie prideda lęšį „Atnaujinti“: nurodykite pasenusias pamokos dalis, tada nukopijuokite užklausą, skirtą pull request, arba sukurkite issue",
+  "emptyTitle": "Nurodykite, kas pasenę",
+  "emptyHint": "Pasirinkite žingsnį, ekrano kopiją, vaizdo įrašą ar bet kurią pamokos dalį, kuri nebeatitinka HAX. Kiekviena pasirinkta dalis pridedama čia.",
+  "problem": "Kas pasenę",
+  "problemHelp": "Ką HAX daro dabar, o pamoka to nerodo.",
+  "fix": "Kas dabar turėtų būti pasakyta ar parodyta (neprivaloma)",
+  "note": "Dar kas nors (neprivaloma)",
+  "remove": "Pašalinti",
+  "copy": "Kopijuoti užklausą",
+  "report": "Pranešti",
+  "reportHelp": "Atveria naują issue GitHub svetainėje, kurioje visa tai jau užpildyta. Reikia GitHub paskyros.",
+  "clear": "Pradėti iš naujo",
+  "preview": "Užklausos peržiūra",
+  "copied": "Užklausa nukopijuota.",
+  "blocked": "Čia kopijuoti neleidžiama. Užklausa pažymėta žemiau: nukopijuokite ją iš ten.",
+  "added": "Pridėta: {kind}.",
+  "same": "Ši dalis jau yra sąraše.",
+  "needs": "Dar reikia: kas pasenę kiekvienoje dalyje.",
+  "video": "Vaizdo įrašas: jei jį reikia įrašyti iš naujo, nurodykite, kas pasikeitė."
+}

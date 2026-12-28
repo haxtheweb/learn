@@ -1,0 +1,23 @@
+{
+  "lens": "Yenilə",
+  "lensSay": "Yeniləmə linzası. Bu dərsliyin HAX ilə artıq uyğun gəlməyən istənilən hissəsini seçin.",
+  "about": "Eynəkləri taxın. Learn saytında onlar Yeniləmə linzasını əlavə edir: dərsliyin köhnəlmiş hissələrini göstərin, sonra pull request üçün sorğunu kopyalayın və ya issue açın",
+  "emptyTitle": "Köhnəlmiş yeri göstərin",
+  "emptyHint": "Dərsliyin HAX ilə artıq uyğun gəlməyən addımını, ekran şəklini, videosunu və ya istənilən hissəsini seçin. Seçdiyiniz hər biri bura əlavə olunur.",
+  "problem": "Nə köhnəlib",
+  "problemHelp": "HAX-ın indi etdiyi, amma dərsliyin göstərmədiyi şey.",
+  "fix": "İndi nə deməli və ya göstərməli olduğu (istəyə bağlı)",
+  "note": "Başqa bir şey (istəyə bağlı)",
+  "remove": "Sil",
+  "copy": "Sorğunu kopyala",
+  "report": "Bildir",
+  "reportHelp": "Bunların hamısı doldurulmuş halda GitHub-da yeni issue açır. GitHub hesabınız olmalıdır.",
+  "clear": "Yenidən başla",
+  "preview": "Sorğunun önizləməsi",
+  "copied": "Sorğu kopyalandı.",
+  "blocked": "Burada kopyalama bloklanıb. Sorğu aşağıda seçilib: oradan kopyalayın.",
+  "added": "{kind} əlavə edildi.",
+  "same": "Bu hissə artıq siyahıdadır.",
+  "needs": "Hələ lazımdır: hər hissə üçün nəyin köhnəldiyi.",
+  "video": "Video: yenidən çəkilməlidirsə, nəyin dəyişdiyini yazın."
+}

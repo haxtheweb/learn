@@ -1,0 +1,23 @@
+{
+  "lens": "Päivitä",
+  "lensSay": "Päivityslinssi. Valitse mikä tahansa tämän opetusohjelman osa, joka ei enää vastaa HAXia.",
+  "about": "Laita suojalasit päähän. Learn-sivustolla ne lisäävät Päivitä-linssin: osoita opetusohjelman vanhentuneet osat ja kopioi sitten kehote pull requestia varten tai avaa issue",
+  "emptyTitle": "Osoita, mikä on vanhentunutta",
+  "emptyHint": "Valitse vaihe, kuvakaappaus, video tai mikä tahansa opetusohjelman osa, joka ei enää vastaa HAXia. Jokainen valitsemasi lisätään tähän.",
+  "problem": "Mikä on vanhentunutta",
+  "problemHelp": "Mitä HAX tekee nyt, mitä opetusohjelma ei näytä.",
+  "fix": "Mitä sen pitäisi nyt sanoa tai näyttää (valinnainen)",
+  "note": "Muuta huomioitavaa (valinnainen)",
+  "remove": "Poista",
+  "copy": "Kopioi kehote",
+  "report": "Ilmoita siitä",
+  "reportHelp": "Avaa GitHubiin uuden issuen, jossa kaikki tämä on valmiiksi täytettynä. Tarvitset GitHub-tilin.",
+  "clear": "Aloita alusta",
+  "preview": "Kehotteen esikatselu",
+  "copied": "Kehote kopioitu.",
+  "blocked": "Kopiointi on estetty täällä. Kehote on valittuna alla: kopioi se sieltä.",
+  "added": "Lisätty: {kind}.",
+  "same": "Tämä osa on jo luettelossa.",
+  "needs": "Vielä tarvitaan: mikä on vanhentunutta, jokaisesta osasta.",
+  "video": "Video: jos se pitää tallentaa uudelleen, kerro, mikä muuttui."
+}

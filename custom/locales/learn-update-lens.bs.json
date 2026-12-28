@@ -1,0 +1,23 @@
+{
+  "lens": "Ažuriraj",
+  "lensSay": "Leća za ažuriranje. Odaberite bilo koji dio ove lekcije koji više ne odgovara HAX-u.",
+  "about": "Stavite naočale. Na Learnu one dodaju leću za ažuriranje: pokažite na zastarjele dijelove lekcije, zatim kopirajte upit za zahtjev za povlačenje (pull request) ili otvorite problem",
+  "emptyTitle": "Pokažite na ono što je zastarjelo",
+  "emptyHint": "Odaberite korak, snimak ekrana, video ili bilo koji dio lekcije koji više ne odgovara HAX-u. Svaki koji odaberete dodaje se ovdje.",
+  "problem": "Šta je zastarjelo",
+  "problemHelp": "Ono što HAX sada radi, a lekcija ne prikazuje.",
+  "fix": "Šta bi sada trebalo pisati ili biti prikazano (neobavezno)",
+  "note": "Još nešto (neobavezno)",
+  "remove": "Ukloni",
+  "copy": "Kopiraj upit",
+  "report": "Prijavi",
+  "reportHelp": "Otvara novi problem na GitHubu sa svim ovim već popunjenim. Potreban vam je GitHub račun.",
+  "clear": "Počni ispočetka",
+  "preview": "Pregled upita",
+  "copied": "Upit je kopiran.",
+  "blocked": "Kopiranje je ovdje blokirano. Upit je označen ispod: kopirajte ga odatle.",
+  "added": "Dodano: {kind}.",
+  "same": "Taj dio je već na popisu.",
+  "needs": "Još je potrebno: šta je zastarjelo, za svaki dio.",
+  "video": "Video: ako ga treba ponovo snimiti, napišite šta se promijenilo."
+}

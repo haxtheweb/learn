@@ -1,0 +1,23 @@
+{
+  "lens": "Haaromsi",
+  "lensSay": "Leensii haaromsaa. Kutaa barnoota kanaa kan kana booda HAX waliin wal hin simne kamiyyuu filadhu.",
+  "about": "Ookulaa kaawwadhu. Learn irratti leensii Haaromsaa ni dabalu: kutaalee barnootaa yeroon itti darbe irratti qubi, ergasii pull request'f ajaja waraabi yookiin issue bani",
+  "emptyTitle": "Waan yeroon itti darbe irratti qubi",
+  "emptyHint": "Tarkaanfii, suuraa iskiriinii, viidiyoo yookiin kutaa barnootaa kan kana booda HAX waliin wal hin simne filadhu. Tokkoon tokkoon isa filattee asitti dabalama.",
+  "problem": "Maaltu yeroon itti darbe",
+  "problemHelp": "Waan HAX amma godhu kan barnoonni hin agarsiisne.",
+  "fix": "Amma maal jechuu yookiin agarsiisuu akka qabu (dirqii miti)",
+  "note": "Waan biraa (dirqii miti)",
+  "remove": "Haqi",
+  "copy": "Ajaja waraabi",
+  "report": "Gabaasi",
+  "reportHelp": "GitHub irratti issue haaraa kana hunda guutee bana. Herrega GitHub si barbaachisa.",
+  "clear": "Jalqabaa eegali",
+  "preview": "Dursa ajajaa",
+  "copied": "Ajajni waraabameera.",
+  "blocked": "Asitti waraabuun dhorkameera. Ajajni armaan gaditti filatameera: achii waraabi.",
+  "added": "{kind} dabalameera.",
+  "same": "Kutaan sun dursee tarree irra jira.",
+  "needs": "Ammas ni barbaachisa: tokkoon tokkoon kutaatiif waan yeroon itti darbe.",
+  "video": "Viidiyoo: irra deebi'amee waraabamuu kan qabu yoo ta'e, maal akka jijjiirame himi."
+}

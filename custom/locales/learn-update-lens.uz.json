@@ -1,0 +1,23 @@
+{
+  "lens": "Yangilash",
+  "lensSay": "Yangilash linzasi. Bu qoʻllanmaning HAX ga endi mos kelmaydigan istalgan qismini tanlang.",
+  "about": "Koʻzoynakni taqing. Learn da u Yangilash linzasini qoʻshadi: qoʻllanmaning eskirgan qismlarini koʻrsating, keyin pull request uchun promptni nusxalang yoki issue oching",
+  "emptyTitle": "Eskirgan joyni koʻrsating",
+  "emptyHint": "Qoʻllanmaning HAX ga endi mos kelmaydigan qadami, skrinshoti, videosi yoki istalgan qismini tanlang. Tanlagan har biringiz shu yerga qoʻshiladi.",
+  "problem": "Nima eskirgan",
+  "problemHelp": "HAX hozir qiladigan, lekin qoʻllanmada koʻrsatilmagan narsa.",
+  "fix": "Endi nima deyilishi yoki koʻrsatilishi kerak (ixtiyoriy)",
+  "note": "Yana biror narsa (ixtiyoriy)",
+  "remove": "Olib tashlash",
+  "copy": "Promptni nusxalash",
+  "report": "Xabar berish",
+  "reportHelp": "GitHub da bularning barchasi toʻldirilgan yangi issue ochadi. Sizga GitHub hisobi kerak.",
+  "clear": "Qaytadan boshlash",
+  "preview": "Promptni oldindan koʻrish",
+  "copied": "Prompt nusxalandi.",
+  "blocked": "Bu yerda nusxalash bloklangan. Prompt quyida belgilangan: uni oʻsha yerdan nusxalang.",
+  "added": "{kind} qoʻshildi.",
+  "same": "Bu qism roʻyxatda allaqachon bor.",
+  "needs": "Yana kerak: har bir qism uchun nima eskirganini yozing.",
+  "video": "Video: agar uni qayta yozib olish kerak boʻlsa, nima oʻzgarganini ayting."
+}

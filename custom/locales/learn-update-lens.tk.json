@@ -1,0 +1,23 @@
+{
+  "lens": "Täzele",
+  "lensSay": "Täzeleme linzasy. Bu gollanmanyň HAX bilen indi gabat gelmeýän islendik bölegini saýlaň.",
+  "about": "Äýnekleri dakyň. Learn-de olar Täzeleme linzasyny goşýar: gollanmanyň könelişen böleklerini görkeziň, soňra pull request üçin görkezmäni göçüriň ýa-da issue açyň",
+  "emptyTitle": "Könelişen zady görkeziň",
+  "emptyHint": "Gollanmanyň HAX bilen indi gabat gelmeýän ädimini, ekran suratyny, wideosyny ýa-da islendik bölegini saýlaň. Saýlan her zadyňyz şu ýere goşulýar.",
+  "problem": "Näme könelişen",
+  "problemHelp": "HAX häzir edýän, ýöne gollanmanyň görkezmeýän zady.",
+  "fix": "Häzir näme diýmeli ýa-da görkezmeli (hökmany däl)",
+  "note": "Başga zat (hökmany däl)",
+  "remove": "Aýyr",
+  "copy": "Görkezmäni göçür",
+  "report": "Habar ber",
+  "reportHelp": "Bularyň hemmesi doldurylan täze issue GitHub-da açylýar. Size GitHub hasaby gerek.",
+  "clear": "Täzeden başla",
+  "preview": "Görkezmäni öňünden görmek",
+  "copied": "Görkezme göçürildi.",
+  "blocked": "Bu ýerde göçürmek gadagan. Görkezme aşakda saýlanan: ony şol ýerden göçüriň.",
+  "added": "{kind} goşuldy.",
+  "same": "Ol bölek eýýäm sanawda.",
+  "needs": "Entek gerek: her bölek üçin näme könelişendigi.",
+  "video": "Wideo: täzeden ýazgy etmek gerek bolsa, nämäniň üýtgändigini aýdyň."
+}

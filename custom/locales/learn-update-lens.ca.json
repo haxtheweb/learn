@@ -1,0 +1,23 @@
+{
+  "lens": "Actualitza",
+  "lensSay": "Lent d'actualització. Seleccioneu qualsevol part d'aquest tutorial que ja no coincideixi amb HAX.",
+  "about": "Poseu-vos les ulleres. A Learn afegeixen la lent d'actualització: assenyaleu les parts d'un tutorial que estan desactualitzades i després copieu una indicació per a una sol·licitud d'incorporació (pull request) o obriu una incidència",
+  "emptyTitle": "Assenyaleu el que està desactualitzat",
+  "emptyHint": "Seleccioneu un pas, una captura de pantalla, el vídeo o qualsevol part d'un tutorial que ja no coincideixi amb HAX. Cada element que seleccioneu s'afegeix aquí.",
+  "problem": "Què està desactualitzat",
+  "problemHelp": "Què fa ara HAX que el tutorial no mostra.",
+  "fix": "Què hauria de dir o mostrar ara (opcional)",
+  "note": "Alguna cosa més (opcional)",
+  "remove": "Elimina",
+  "copy": "Copia la indicació",
+  "report": "Informa'n",
+  "reportHelp": "Obre una incidència nova a GitHub amb tot això ja emplenat. Cal un compte de GitHub.",
+  "clear": "Torna a començar",
+  "preview": "Previsualització de la indicació",
+  "copied": "S'ha copiat la indicació.",
+  "blocked": "Aquí la còpia està bloquejada. La indicació està seleccionada a sota: copieu-la des d'allà.",
+  "added": "S'ha afegit: {kind}.",
+  "same": "Aquesta part ja és a la llista.",
+  "needs": "Encara falta: què està desactualitzat, per a cada part.",
+  "video": "Un vídeo: si cal tornar-lo a gravar, expliqueu què ha canviat."
+}
