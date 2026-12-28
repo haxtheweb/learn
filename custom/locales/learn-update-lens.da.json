@@ -1,0 +1,23 @@
+{
+  "lens": "Opdater",
+  "lensSay": "Opdateringslinse. Vælg en del af denne vejledning, der ikke længere passer til HAX.",
+  "about": "Tag brillerne på. I Learn tilføjer de opdateringslinsen: peg på de dele af en vejledning, der er forældede, og kopiér så en prompt til en pull request, eller opret en issue",
+  "emptyTitle": "Peg på det, der er forældet",
+  "emptyHint": "Vælg et trin, et skærmbillede, videoen eller en anden del af en vejledning, der ikke længere passer til HAX. Alt, hvad du vælger, tilføjes her.",
+  "problem": "Hvad der er forældet",
+  "problemHelp": "Hvad HAX gør nu, som vejledningen ikke viser.",
+  "fix": "Hvad den bør sige eller vise nu (valgfrit)",
+  "note": "Andet (valgfrit)",
+  "remove": "Fjern",
+  "copy": "Kopiér prompt",
+  "report": "Rapportér det",
+  "reportHelp": "Åbner en ny issue på GitHub med det hele udfyldt. Du skal have en GitHub-konto.",
+  "clear": "Start forfra",
+  "preview": "Forhåndsvisning af prompt",
+  "copied": "Prompten er kopieret.",
+  "blocked": "Kopiering er blokeret her. Prompten er markeret nedenfor: kopiér den derfra.",
+  "added": "{kind} tilføjet.",
+  "same": "Den del er allerede på listen.",
+  "needs": "Mangler stadig: hvad der er forældet, for hver del.",
+  "video": "En video: hvis den skal optages igen, så beskriv, hvad der er ændret."
+}

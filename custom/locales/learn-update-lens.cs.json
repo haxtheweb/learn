@@ -1,0 +1,23 @@
+{
+  "lens": "Aktualizovat",
+  "lensSay": "Čočka Aktualizovat. Vyberte libovolnou část tohoto návodu, která už neodpovídá systému HAX.",
+  "about": "Nasaďte si brýle. V Learn přidají čočku Aktualizovat: ukažte na zastaralé části návodu a pak zkopírujte zadání pro pull request nebo otevřete issue",
+  "emptyTitle": "Ukažte na to, co je zastaralé",
+  "emptyHint": "Vyberte krok, snímek obrazovky, video nebo libovolnou část návodu, která už neodpovídá systému HAX. Každá vybraná část se přidá sem.",
+  "problem": "Co je zastaralé",
+  "problemHelp": "Co HAX nyní dělá, ale návod to neukazuje.",
+  "fix": "Co by tam mělo být napsáno nebo ukázáno (nepovinné)",
+  "note": "Cokoli dalšího (nepovinné)",
+  "remove": "Odebrat",
+  "copy": "Kopírovat zadání",
+  "report": "Nahlásit",
+  "reportHelp": "Otevře na GitHub nové issue se vším už vyplněným. Potřebujete účet GitHub.",
+  "clear": "Začít znovu",
+  "preview": "Náhled zadání",
+  "copied": "Zadání zkopírováno.",
+  "blocked": "Kopírování je zde zablokované. Zadání je vybrané níže: zkopírujte ho odtud.",
+  "added": "Přidáno: {kind}.",
+  "same": "Tato část už v seznamu je.",
+  "needs": "Ještě chybí: co je zastaralé, u každé části.",
+  "video": "Video: pokud se musí natočit znovu, napište, co se změnilo."
+}

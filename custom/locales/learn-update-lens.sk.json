@@ -1,0 +1,23 @@
+{
+  "lens": "Aktualizovať",
+  "lensSay": "Šošovka Aktualizovať. Vyberte ľubovoľnú časť tohto návodu, ktorá už nezodpovedá HAX.",
+  "about": "Nasaďte si okuliare. V Learn pridávajú šošovku Aktualizovať: ukážte na neaktuálne časti návodu a potom skopírujte výzvu na pull request alebo otvorte hlásenie",
+  "emptyTitle": "Ukážte, čo je neaktuálne",
+  "emptyHint": "Vyberte krok, snímku obrazovky, video alebo ľubovoľnú časť návodu, ktorá už nezodpovedá HAX. Každá vybraná časť sa pridá sem.",
+  "problem": "Čo je neaktuálne",
+  "problemHelp": "Čo HAX robí teraz a návod to neukazuje.",
+  "fix": "Čo by tu malo byť napísané alebo ukázané teraz (nepovinné)",
+  "note": "Čokoľvek ďalšie (nepovinné)",
+  "remove": "Odstrániť",
+  "copy": "Kopírovať výzvu",
+  "report": "Nahlásiť",
+  "reportHelp": "Otvorí na GitHub nové hlásenie so všetkými týmito údajmi. Potrebujete účet GitHub.",
+  "clear": "Začať odznova",
+  "preview": "Náhľad výzvy",
+  "copied": "Výzva bola skopírovaná.",
+  "blocked": "Kopírovanie je tu zablokované. Výzva je označená nižšie: skopírujte ju odtiaľ.",
+  "added": "Pridané: {kind}.",
+  "same": "Táto časť už v zozname je.",
+  "needs": "Ešte treba pri každej časti uviesť, čo je neaktuálne.",
+  "video": "Video: ak ho treba nahrať znova, napíšte, čo sa zmenilo."
+}

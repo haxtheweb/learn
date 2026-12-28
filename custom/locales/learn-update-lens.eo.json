@@ -1,0 +1,23 @@
+{
+  "lens": "Ĝisdatigi",
+  "lensSay": "Lenso Ĝisdatigi. Elektu ajnan parton de ĉi tiu lernilo, kiu ne plu kongruas kun HAX.",
+  "about": "Surmetu la okulvitrojn. En Learn ili aldonas la lenson Ĝisdatigi: montru la malaktualajn partojn de lernilo, poste kopiu peton por tirpeto aŭ malfermu problemraporton",
+  "emptyTitle": "Montru, kio estas malaktuala",
+  "emptyHint": "Elektu paŝon, ekrankopion, la videon aŭ ajnan parton de lernilo, kiu ne plu kongruas kun HAX. Ĉiu elektita estas aldonata ĉi tie.",
+  "problem": "Kio estas malaktuala",
+  "problemHelp": "Kion HAX nun faras, sed la lernilo ne montras.",
+  "fix": "Kion ĝi nun devus diri aŭ montri (nedevige)",
+  "note": "Io alia (nedevige)",
+  "remove": "Forigi",
+  "copy": "Kopii la peton",
+  "report": "Raporti ĝin",
+  "reportHelp": "Malfermas novan problemraporton en GitHub kun ĉio ĉi jam plenigita. Vi bezonas GitHub-konton.",
+  "clear": "Rekomenci",
+  "preview": "Antaŭrigardo de la peto",
+  "copied": "Peto kopiita.",
+  "blocked": "Kopiado estas blokita ĉi tie. La peto estas elektita sube: kopiu ĝin de tie.",
+  "added": "Aldonita: {kind}.",
+  "same": "Tiu parto jam estas en la listo.",
+  "needs": "Ankoraŭ bezonata: kio estas malaktuala, por ĉiu parto.",
+  "video": "Video: se necesas registri ĝin denove, diru, kio ŝanĝiĝis."
+}

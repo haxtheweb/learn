@@ -1,0 +1,23 @@
+{
+  "lens": "Ṣe ìmúdójúìwọ̀n",
+  "lensSay": "Lẹ́ńsì ìmúdójúìwọ̀n. Yan apá èyíkéyìí nínú ìkọ́ni yìí tí kò bá HAX mu mọ́.",
+  "about": "Wọ gíláàsì ojú. Lórí Learn wọ́n fi lẹ́ńsì Ìmúdójúìwọ̀n kún un: tọ́ka sí àwọn apá ìkọ́ni tí kò bóde mu mọ́, lẹ́yìn náà da ìtọ́ni kọ fún pull request tàbí ṣí issue kan",
+  "emptyTitle": "Tọ́ka sí ohun tí kò bóde mu mọ́",
+  "emptyHint": "Yan ìgbésẹ̀ kan, àwòrán ojú-ìbòjú, fídíò náà tàbí apá èyíkéyìí nínú ìkọ́ni tí kò bá HAX mu mọ́. A ó fi ọ̀kọ̀ọ̀kan tí o bá yan kún ibí.",
+  "problem": "Ohun tí kò bóde mu mọ́",
+  "problemHelp": "Ohun tí HAX ń ṣe báyìí tí ìkọ́ni náà kò fi hàn.",
+  "fix": "Ohun tó yẹ kí ó sọ tàbí fi hàn báyìí (kò pọndandan)",
+  "note": "Ohunkóhun mìíràn (kò pọndandan)",
+  "remove": "Yọ kúrò",
+  "copy": "Dà ìtọ́ni kọ",
+  "report": "Fi tó wa létí",
+  "reportHelp": "Ó ṣí issue tuntun lórí GitHub pẹ̀lú gbogbo èyí tí a ti kọ sínú rẹ̀. O nílò àkántì GitHub.",
+  "clear": "Bẹ̀rẹ̀ lákọ̀tun",
+  "preview": "Àwòtẹ́lẹ̀ ìtọ́ni",
+  "copied": "A ti da ìtọ́ni kọ.",
+  "blocked": "A dènà ẹ̀dà ṣíṣe níbí. A ti yan ìtọ́ni náà nísàlẹ̀: da kọ láti ibẹ̀.",
+  "added": "A ti fi {kind} kún un.",
+  "same": "Apá yẹn ti wà lórí àkójọ tẹ́lẹ̀.",
+  "needs": "A ṣì nílò: ohun tí kò bóde mu mọ́, fún apá kọ̀ọ̀kan.",
+  "video": "Fídíò: tí ó bá nílò gbígbàsílẹ̀ lẹ́ẹ̀kan sí i, sọ ohun tó yí padà."
+}

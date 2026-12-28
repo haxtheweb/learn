@@ -1,0 +1,23 @@
+{
+  "lens": "Uppfæra",
+  "lensSay": "Uppfærslulinsa. Veldu hvaða hluta þessa kennsluefnis sem er sem á ekki lengur við um HAX.",
+  "about": "Settu upp gleraugun. Á Learn bæta þau við Uppfærslulinsunni: bentu á úrelta hluta kennsluefnis og afritaðu svo fyrirmæli fyrir pull request eða opnaðu issue",
+  "emptyTitle": "Bentu á það sem er úrelt",
+  "emptyHint": "Veldu skref, skjámynd, myndbandið eða hvaða hluta kennsluefnis sem er sem á ekki lengur við um HAX. Allt sem þú velur bætist við hér.",
+  "problem": "Hvað er úrelt",
+  "problemHelp": "Það sem HAX gerir núna en kennsluefnið sýnir ekki.",
+  "fix": "Hvað ætti að standa eða sjást núna (valfrjálst)",
+  "note": "Eitthvað annað (valfrjálst)",
+  "remove": "Fjarlægja",
+  "copy": "Afrita fyrirmæli",
+  "report": "Tilkynna það",
+  "reportHelp": "Opnar nýtt issue á GitHub með öllu þessu útfylltu. Þú þarft GitHub-aðgang.",
+  "clear": "Byrja upp á nýtt",
+  "preview": "Forskoðun fyrirmæla",
+  "copied": "Fyrirmælin voru afrituð.",
+  "blocked": "Lokað er á afritun hér. Fyrirmælin eru valin fyrir neðan: afritaðu þau þaðan.",
+  "added": "{kind} bætt við.",
+  "same": "Þessi hluti er þegar á listanum.",
+  "needs": "Enn vantar: hvað er úrelt, fyrir hvern hluta.",
+  "video": "Myndband: ef taka þarf það upp aftur, segðu hvað breyttist."
+}

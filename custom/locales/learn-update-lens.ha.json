@@ -1,0 +1,23 @@
+{
+  "lens": "Sabunta",
+  "lensSay": "Lens ɗin Sabunta. Zaɓi duk wani ɓangare na wannan koyarwa da bai dace da HAX ba kuma.",
+  "about": "Saka tabarau. A Learn suna ƙara lens ɗin Sabunta: nuna ɓangarorin koyarwa da suka tsufa, sannan ka kwafi umarni don pull request ko ka buɗe batun matsala (issue)",
+  "emptyTitle": "Nuna abin da ya tsufa",
+  "emptyHint": "Zaɓi mataki, hoton allo, bidiyo ko kowane ɓangare na koyarwa da bai dace da HAX ba kuma. Duk wanda ka zaɓa za a ƙara shi a nan.",
+  "problem": "Abin da ya tsufa",
+  "problemHelp": "Abin da HAX ke yi yanzu wanda koyarwar ba ta nuna ba.",
+  "fix": "Abin da ya kamata ta faɗa ko ta nuna yanzu (zaɓi ne)",
+  "note": "Wani abu dabam (zaɓi ne)",
+  "remove": "Cire",
+  "copy": "Kwafi umarni",
+  "report": "Kai rahoto",
+  "reportHelp": "Yana buɗe sabon batun matsala a GitHub da duk wannan a cike. Kana buƙatar asusun GitHub.",
+  "clear": "Fara daga farko",
+  "preview": "Samfotin umarni",
+  "copied": "An kwafi umarnin.",
+  "blocked": "An toshe kwafi a nan. An zaɓi umarnin a ƙasa: kwafe shi daga can.",
+  "added": "An ƙara {kind}.",
+  "same": "Wannan ɓangaren yana cikin jerin tuni.",
+  "needs": "Har yanzu ana buƙata: abin da ya tsufa, ga kowane ɓangare.",
+  "video": "Bidiyo: idan yana buƙatar a sake ɗaukarsa, faɗi abin da ya canza."
+}

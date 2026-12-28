@@ -1,0 +1,23 @@
+{
+  "lens": "Vandudza",
+  "lensSay": "Lenzi yekuVandudza. Sarudza chikamu chipi zvacho chechidzidzo ichi chisisafambirani neHAX.",
+  "about": "Pfeka magirazi. PaLearn anowedzera lenzi yekuVandudza: nongedza zvikamu zvechidzidzo zvasakara, wobva wakopa prompt yepull request kana kuvhura nyaya",
+  "emptyTitle": "Nongedza zvasakara",
+  "emptyHint": "Sarudza danho, mufananidzo wechiratidziro, vhidhiyo kana chikamu chipi zvacho chechidzidzo chisisafambirani neHAX. Chimwe nechimwe chaunosarudza chinowedzerwa pano.",
+  "problem": "Chii chasakara",
+  "problemHelp": "Zvinoitwa neHAX iye zvino zvisingaratidzwi nechidzidzo.",
+  "fix": "Zvainofanira kutaura kana kuratidza iye zvino (hazvimanikidzwi)",
+  "note": "Chimwe chinhu (hazvimanikidzwi)",
+  "remove": "Bvisa",
+  "copy": "Kopa prompt",
+  "report": "Zvizivise",
+  "reportHelp": "Inovhura nyaya itsva paGitHub ine zvose izvi zvatozadzwa. Unoda account yeGitHub.",
+  "clear": "Tanga patsva",
+  "preview": "Kutanga waona prompt",
+  "copied": "Prompt yakopwa.",
+  "blocked": "Kukopa kwakadziviswa pano. Prompt yasarudzwa pasi apa: ikope kubva ipapo.",
+  "added": "{kind} yawedzerwa.",
+  "same": "Chikamu ichocho chatova pachinyorwa.",
+  "needs": "Zvichiri kudiwa: zvasakara, pachikamu chimwe nechimwe.",
+  "video": "Vhidhiyo: kana ichida kurekodhwa zvakare, taura chakachinja."
+}

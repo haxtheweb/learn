@@ -1,0 +1,23 @@
+{
+  "lens": "Aktualiséieren",
+  "lensSay": "Lëns „Aktualiséieren“. Wielt en Deel vun dësem Tutorial aus, deen net méi mam HAX iwwereneestëmmt.",
+  "about": "Dot de Brëll un. Op Learn setzt en d'Lëns „Aktualiséieren“ derbäi: weist op d'Deeler vun engem Tutorial, déi net méi aktuell sinn, da kopéiert e Prompt fir e Pull Request oder maacht en Issue op",
+  "emptyTitle": "Weist op dat, wat net méi aktuell ass",
+  "emptyHint": "Wielt e Schrëtt, e Screenshot, de Video oder en Deel vun engem Tutorial aus, deen net méi mam HAX iwwereneestëmmt. Alles, wat Dir auswielt, gëtt hei derbäigesat.",
+  "problem": "Wat ass net méi aktuell",
+  "problemHelp": "Wat HAX elo mécht, wat den Tutorial net weist.",
+  "fix": "Wat en elo soe oder weise sollt (fakultativ)",
+  "note": "Soss nach eppes (fakultativ)",
+  "remove": "Ewechhuelen",
+  "copy": "Prompt kopéieren",
+  "report": "Mellen",
+  "reportHelp": "Mécht en neien Issue op GitHub op, wou dat alles schonn ausgefëllt ass. Dir braucht e GitHub-Kont.",
+  "clear": "Nei ufänken",
+  "preview": "Virschau vum Prompt",
+  "copied": "Prompt kopéiert.",
+  "blocked": "Kopéieren ass hei gespaart. De Prompt ass hei drënner markéiert: kopéiert en do.",
+  "added": "{kind} derbäigesat.",
+  "same": "Deen Deel steet schonn op der Lëscht.",
+  "needs": "Feelt nach: wat net méi aktuell ass, fir all Deel.",
+  "video": "E Video: wann en nei opgeholl muss ginn, sot, wat geännert huet."
+}

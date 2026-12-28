@@ -1,0 +1,23 @@
+{
+  "lens": "Nû bike",
+  "lensSay": "Merceka nûkirinê. Her beşeke vê dersê ya ku êdî li HAX nayê hilbijêre.",
+  "about": "Berçavkan li çavê xwe bike. Li Learn ew merceka Nûkirinê lê zêde dikin: beşên dersê yên kevnbûyî nîşan bide, paşê ji bo pull requestekê promptekê kopî bike an issueyekê veke",
+  "emptyTitle": "Tiştê ku kevn bûye nîşan bide",
+  "emptyHint": "Gaveke, dîmeneke ekranê, vîdyoyê an her beşeke dersê ya ku êdî li HAX nayê hilbijêre. Her yê ku tu hilbijêrî li vir tê zêdekirin.",
+  "problem": "Çi kevn bûye",
+  "problemHelp": "Tiştê ku HAX niha dike lê ders nîşan nade.",
+  "fix": "Divê niha çi bêje an nîşan bide (ne mecbûrî)",
+  "note": "Tiştekî din (ne mecbûrî)",
+  "remove": "Rake",
+  "copy": "Promptê kopî bike",
+  "report": "Ragihîne",
+  "reportHelp": "Li GitHub issueyeke nû ya ku ev hemû tê de dagirtî ye vedike. Hesabekî GitHub ji te re lazim e.",
+  "clear": "Ji nû ve dest pê bike",
+  "preview": "Pêşdîtina promptê",
+  "copied": "Prompt hat kopîkirin.",
+  "blocked": "Li vir kopîkirin astengkirî ye. Prompt li jêr hatiye hilbijartin: ji wir kopî bike.",
+  "added": "{kind} hat zêdekirin.",
+  "same": "Ew beş jixwe di lîsteyê de ye.",
+  "needs": "Hîn pêwîst e: ji bo her beşê, çi kevn bûye.",
+  "video": "Vîdyo: ger divê dîsa were tomarkirin, bêje çi guheriye."
+}

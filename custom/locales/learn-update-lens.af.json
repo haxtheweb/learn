@@ -1,0 +1,23 @@
+{
+  "lens": "Werk by",
+  "lensSay": "Bywerklens. Kies enige deel van hierdie tutoriaal wat nie meer met HAX ooreenstem nie.",
+  "about": "Sit die bril op. Op Learn voeg dit die bywerklens by: wys na die dele van 'n tutoriaal wat verouderd is, en kopieer dan 'n opdrag vir 'n pull request of maak 'n issue oop",
+  "emptyTitle": "Wys na wat verouderd is",
+  "emptyHint": "Kies 'n stap, 'n skermskoot, die video of enige deel van 'n tutoriaal wat nie meer met HAX ooreenstem nie. Elkeen wat jy kies, word hier bygevoeg.",
+  "problem": "Wat verouderd is",
+  "problemHelp": "Wat HAX nou doen wat die tutoriaal nie wys nie.",
+  "fix": "Wat dit nou moet sê of wys (opsioneel)",
+  "note": "Enigiets anders (opsioneel)",
+  "remove": "Verwyder",
+  "copy": "Kopieer opdrag",
+  "report": "Meld dit aan",
+  "reportHelp": "Maak 'n nuwe issue op GitHub oop met dit alles ingevul. Jy het 'n GitHub-rekening nodig.",
+  "clear": "Begin oor",
+  "preview": "Opdragvoorskou",
+  "copied": "Opdrag gekopieer.",
+  "blocked": "Kopiëring word hier geblokkeer. Die opdrag is hieronder gekies: kopieer dit van daar.",
+  "added": "{kind} bygevoeg.",
+  "same": "Daardie deel is reeds op die lys.",
+  "needs": "Nog nodig: wat verouderd is, vir elke deel.",
+  "video": "'n Video: as dit weer opgeneem moet word, sê wat verander het."
+}

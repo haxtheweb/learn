@@ -1,0 +1,23 @@
+{
+  "lens": "Nuashonraigh",
+  "lensSay": "Lionsa nuashonraithe. Roghnaigh aon chuid den rang teagaisc seo nach dtagann le HAX a thuilleadh.",
+  "about": "Cuir ort na gloiní cosanta. Ar Learn cuireann siad an lionsa nuashonraithe leis: dírigh ar na codanna de rang teagaisc atá as dáta, ansin cóipeáil leid d’iarratas tarraingthe nó oscail saincheist",
+  "emptyTitle": "Dírigh ar a bhfuil as dáta",
+  "emptyHint": "Roghnaigh céim, seat scáileáin, an físeán nó aon chuid de rang teagaisc nach dtagann le HAX a thuilleadh. Cuirtear gach ceann a roghnaíonn tú anseo.",
+  "problem": "Cad atá as dáta",
+  "problemHelp": "An rud a dhéanann HAX anois nach dtaispeánann an rang teagaisc.",
+  "fix": "Cad ba cheart a rá nó a thaispeáint anois (roghnach)",
+  "note": "Aon rud eile (roghnach)",
+  "remove": "Bain",
+  "copy": "Cóipeáil an leid",
+  "report": "Tuairiscigh é",
+  "reportHelp": "Osclaíonn sé saincheist nua ar GitHub agus é seo go léir líonta isteach. Teastaíonn cuntas GitHub uait.",
+  "clear": "Tosaigh as an nua",
+  "preview": "Réamhamharc ar an leid",
+  "copied": "Cóipeáladh an leid.",
+  "blocked": "Tá cóipeáil bactha anseo. Tá an leid roghnaithe thíos: cóipeáil as sin í.",
+  "added": "{kind} curtha leis.",
+  "same": "Tá an chuid sin ar an liosta cheana.",
+  "needs": "Fós de dhíth: cad atá as dáta, do gach cuid.",
+  "video": "Físeán: más gá é a thaifeadadh arís, abair cad a d’athraigh."
+}

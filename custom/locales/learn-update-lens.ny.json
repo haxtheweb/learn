@@ -1,0 +1,23 @@
+{
+  "lens": "Sinthani",
+  "lensSay": "Lensi ya Sinthani. Sankhani mbali iliyonse ya phunziroli yomwe siikugwirizananso ndi HAX.",
+  "about": "Valani magalasi. Pa Learn amawonjezera lensi ya Sinthani: lozani mbali za phunziro zomwe ndi zachikale, kenako koperani malangizo a pull request kapena tsegulani nkhani",
+  "emptyTitle": "Lozani zomwe ndi zachikale",
+  "emptyHint": "Sankhani sitepe, chithunzi cha sikirini, kanema kapena mbali iliyonse ya phunziro yomwe siikugwirizananso ndi HAX. Chilichonse chomwe musankha chiwonjezedwa apa.",
+  "problem": "Chomwe chili chachikale",
+  "problemHelp": "Zomwe HAX imachita tsopano zomwe phunziro siliwonetsa.",
+  "fix": "Zomwe liyenera kunena kapena kuwonetsa tsopano (ngati mukufuna)",
+  "note": "China chilichonse (ngati mukufuna)",
+  "remove": "Chotsani",
+  "copy": "Koperani malangizo",
+  "report": "Nenani za vutoli",
+  "reportHelp": "Imatsegula nkhani yatsopano pa GitHub ndi zonsezi zitalembedwa kale. Mukufunika akaunti ya GitHub.",
+  "clear": "Yambaninso",
+  "preview": "Chiwonetsero cha malangizo",
+  "copied": "Malangizo akoperedwa.",
+  "blocked": "Kukopera kwaletsedwa pano. Malangizo asankhidwa pansipa: akopereni kuchokera pamenepo.",
+  "added": "{kind} yawonjezedwa.",
+  "same": "Mbali imeneyo ili kale pa mndandanda.",
+  "needs": "Pakufunikabe: chomwe chili chachikale, pa mbali iliyonse.",
+  "video": "Kanema: ngati akufunika kujambulidwanso, nenani chomwe chasintha."
+}

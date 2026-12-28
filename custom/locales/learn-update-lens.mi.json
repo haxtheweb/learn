@@ -1,0 +1,23 @@
+{
+  "lens": "Whakahou",
+  "lensSay": "Arotahi whakahou. Tīpakohia tētahi wāhanga o tēnei aratohu kāore e hāngai ana ki HAX ināianei.",
+  "about": "Kuhuna ngā mōhiti. I Learn ka tāpiri rātou i te arotahi Whakahou: tohua ngā wāhanga kua tawhito o te aratohu, kātahi ka tārua i te tohutohu mō te tono tō, ka huaki rānei i tētahi take",
+  "emptyTitle": "Tohua te mea kua tawhito",
+  "emptyHint": "Tīpakohia he hipanga, he whakaahua mata, te ataata, tētahi wāhanga rānei o te aratohu kāore e hāngai ana ki HAX ināianei. Ka tāpirihia ki konei ia mea ka tīpakohia e koe.",
+  "problem": "He aha kua tawhito",
+  "problemHelp": "Ko te mea e mahia ana e HAX ināianei kāore e whakaaturia ana e te aratohu.",
+  "fix": "Me aha te kōrero, te whakaaturanga rānei ināianei (kōwhiringa)",
+  "note": "Tētahi atu mea (kōwhiringa)",
+  "remove": "Tango",
+  "copy": "Tārua te tohutohu",
+  "report": "Pūrongotia",
+  "reportHelp": "Ka huaki i tētahi take hou i GitHub kua oti kē ēnei katoa te whakakī. Me whai pūkete GitHub koe.",
+  "clear": "Tīmata anō",
+  "preview": "Arokite tohutohu",
+  "copied": "Kua tāruatia te tohutohu.",
+  "blocked": "Kua āraia te tārua i konei. Kua tīpakohia te tohutohu i raro: tāruatia mai i reira.",
+  "added": "Kua tāpirihia {kind}.",
+  "same": "Kei te rārangi kē taua wāhanga.",
+  "needs": "E hiahiatia tonutia ana: he aha kua tawhito, mō ia wāhanga.",
+  "video": "He ataata: mēnā me hopu anō, kōrerotia he aha kua rerekē."
+}

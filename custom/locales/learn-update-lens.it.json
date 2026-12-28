@@ -1,0 +1,23 @@
+{
+  "lens": "Aggiorna",
+  "lensSay": "Lente Aggiorna. Seleziona una parte di questo tutorial che non corrisponde più a HAX.",
+  "about": "Indossa gli occhiali. Su Learn aggiungono la lente Aggiorna: indica le parti di un tutorial non più aggiornate, poi copia un prompt per una pull request o apri una issue",
+  "emptyTitle": "Indica ciò che non è aggiornato",
+  "emptyHint": "Seleziona un passaggio, uno screenshot, il video o qualsiasi parte di un tutorial che non corrisponde più a HAX. Ogni elemento selezionato viene aggiunto qui.",
+  "problem": "Che cosa non è aggiornato",
+  "problemHelp": "Che cosa fa ora HAX che il tutorial non mostra.",
+  "fix": "Che cosa dovrebbe dire o mostrare ora (facoltativo)",
+  "note": "Altro (facoltativo)",
+  "remove": "Rimuovi",
+  "copy": "Copia prompt",
+  "report": "Segnala",
+  "reportHelp": "Apre una nuova issue su GitHub già compilata con tutto questo. Serve un account GitHub.",
+  "clear": "Ricomincia",
+  "preview": "Anteprima del prompt",
+  "copied": "Prompt copiato.",
+  "blocked": "Qui la copia è bloccata. Il prompt è selezionato qui sotto: copialo da lì.",
+  "added": "Aggiunto: {kind}.",
+  "same": "Quella parte è già nell'elenco.",
+  "needs": "Manca ancora: che cosa non è aggiornato, per ogni parte.",
+  "video": "Un video: se va registrato di nuovo, spiega che cosa è cambiato."
+}

@@ -1,0 +1,23 @@
+{
+  "lens": "Uppdatera",
+  "lensSay": "Uppdateringslinsen. Markera valfri del av guiden som inte längre stämmer med HAX.",
+  "about": "Sätt på glasögonen. På Learn lägger de till linsen Uppdatera: peka på de delar av en guide som är inaktuella och kopiera sedan en prompt för en pull request eller öppna ett ärende",
+  "emptyTitle": "Peka på det som är inaktuellt",
+  "emptyHint": "Markera ett steg, en skärmbild, videon eller valfri del av en guide som inte längre stämmer med HAX. Allt du markerar läggs till här.",
+  "problem": "Vad som är inaktuellt",
+  "problemHelp": "Vad HAX gör nu som guiden inte visar.",
+  "fix": "Vad det borde stå eller visas nu (valfritt)",
+  "note": "Något annat (valfritt)",
+  "remove": "Ta bort",
+  "copy": "Kopiera prompt",
+  "report": "Rapportera",
+  "reportHelp": "Öppnar ett nytt ärende på GitHub med allt detta ifyllt. Du behöver ett GitHub-konto.",
+  "clear": "Börja om",
+  "preview": "Förhandsvisning av prompten",
+  "copied": "Prompten kopierad.",
+  "blocked": "Kopiering är blockerad här. Prompten är markerad nedan: kopiera den därifrån.",
+  "added": "{kind} har lagts till.",
+  "same": "Den delen finns redan i listan.",
+  "needs": "Saknas fortfarande: vad som är inaktuellt, för varje del.",
+  "video": "En video: om den behöver spelas in igen, ange vad som har ändrats."
+}

@@ -1,0 +1,23 @@
+{
+  "lens": "Musuqchay",
+  "lensSay": "Musuqchay lente. Kay tutorialpa HAX nisqawan mana tupaqña mayqin partentapas akllay.",
+  "about": "Qhawanakunata churakuy. Learn nisqapi Musuqchay lenteta yapan: tutorialpa ñawpa pachamanta partenkunata tuyuy, chaymanta pull request ruwanapaq prompt kopiay utaq issue kichay",
+  "emptyTitle": "Ñawpa pachamanta kaqta tuyuy",
+  "emptyHint": "Huk ruwayta, pantalla siq'ita, videota utaq tutorialpa HAX nisqawan mana tupaqña mayqin partentapas akllay. Sapa akllasqaykim kayman yapakun.",
+  "problem": "Imataq ñawpa pachamanta",
+  "problemHelp": "Imatataq HAX kunan ruwan, tutorialtaq mana rikuchinchu.",
+  "fix": "Kunan imata ninan utaq rikuchinan (munaspalla)",
+  "note": "Huk imapas (munaspalla)",
+  "remove": "Qichuy",
+  "copy": "Kamachiyta kopiay",
+  "report": "Willakuy",
+  "reportHelp": "GitHub nisqapi huk musuq issue nisqata kichan, kay llapanwan hunt'asqata. GitHub cuentam necesitanki.",
+  "clear": "Hukmanta qallariy",
+  "preview": "Promptta ñawpaq qhaway",
+  "copied": "Prompt kopiasqa.",
+  "blocked": "Kaypiqa kopiay hark'asqam. Promptqa urapi akllasqa kachkan: chaymanta kopiay.",
+  "added": "{kind} yapasqa.",
+  "same": "Chay parteqa sinripiñam kachkan.",
+  "needs": "Kaqtaraqmi pisin: sapa partepaq imachus ñawpa pachamanta.",
+  "video": "Video: yapamanta grabanan kaptinqa, imachus tikrasqanta willay."
+}

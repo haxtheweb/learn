@@ -1,0 +1,23 @@
+{
+  "lens": "Anyari",
+  "lensSay": "Lensa Anyari. Pilih bagean endi wae saka tutorial iki sing wis ora cocog karo HAX.",
+  "about": "Anggonen kacamatane. Ing Learn kacamata iki nambah lensa Anyari: tudingen bagean tutorial sing wis lawas, banjur salin prompt kanggo pull request utawa bukak issue",
+  "emptyTitle": "Tudingen apa sing wis lawas",
+  "emptyHint": "Pilih langkah, gambar layar, video, utawa bagean endi wae saka tutorial sing wis ora cocog karo HAX. Saben sing sampeyan pilih ditambahake ing kene.",
+  "problem": "Apa sing wis lawas",
+  "problemHelp": "Apa sing saiki ditindakake HAX nanging ora dituduhake ing tutorial.",
+  "fix": "Apa sing kudune diomongake utawa ditampilake saiki (opsional)",
+  "note": "Liya-liyane (opsional)",
+  "remove": "Busak",
+  "copy": "Salin prompt",
+  "report": "Laporake",
+  "reportHelp": "Mbukak issue anyar ing GitHub kanthi kabeh iki wis diisi. Sampeyan butuh akun GitHub.",
+  "clear": "Wiwiti maneh",
+  "preview": "Pratinjau prompt",
+  "copied": "Prompt wis disalin.",
+  "blocked": "Nyalin diblokir ing kene. Prompt ing ngisor wis dipilih: salinen saka kono.",
+  "added": "{kind} ditambahake.",
+  "same": "Bagean kuwi wis ana ing daftar.",
+  "needs": "Isih dibutuhake: apa sing wis lawas, kanggo saben bagean.",
+  "video": "Video: yen kudu direkam maneh, omongna apa sing owah."
+}

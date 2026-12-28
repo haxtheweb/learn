@@ -1,0 +1,23 @@
+{
+  "lens": "Hlaziya",
+  "lensSay": "Ilensi yokuHlaziya. Khetha nayiphi na indawo yesi sifundo engasahambelani ne-HAX.",
+  "about": "Nxiba iigogile. Kwi-Learn zongeza ilensi yokuHlaziya: khomba iindawo zesifundo eziphelelwe lixesha, uze ukope umyalelo we-pull request okanye uvule i-issue",
+  "emptyTitle": "Khomba oko kuphelelwe lixesha",
+  "emptyHint": "Khetha inyathelo, umfanekiso wesikrini, ividiyo okanye nayiphi na indawo yesifundo engasahambelani ne-HAX. Nganye oyikhethayo yongezwa apha.",
+  "problem": "Yintoni ephelelwe lixesha",
+  "problemHelp": "Oko i-HAX ikwenzayo ngoku isifundo singakubonisiyo.",
+  "fix": "Ekufanele ikuthethe okanye ikubonise ngoku (ukhetho)",
+  "note": "Nantoni na enye (ukhetho)",
+  "remove": "Susa",
+  "copy": "Kopa umyalelo",
+  "report": "Yixele",
+  "reportHelp": "Ivula i-issue entsha kwi-GitHub ngako konke oku sele kuzaliswe. Ufuna iakhawunti ye-GitHub.",
+  "clear": "Qala kwakhona",
+  "preview": "Ukujonga umyalelo kwangaphambili",
+  "copied": "Umyalelo ukotshiwe.",
+  "blocked": "Ukukopa kuvaliwe apha. Umyalelo ukhethiwe ngezantsi: wukope apho.",
+  "added": "Kongezwe {kind}.",
+  "same": "Loo ndawo sele ikuluhlu.",
+  "needs": "Kusafuneka: yintoni ephelelwe lixesha, kwindawo nganye.",
+  "video": "Ividiyo: ukuba kufuneka ishicilelwe kwakhona, chaza okutshintshileyo."
+}

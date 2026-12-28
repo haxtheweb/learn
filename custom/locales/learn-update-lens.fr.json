@@ -1,0 +1,23 @@
+{
+  "lens": "Mettre à jour",
+  "lensSay": "Lentille de mise à jour. Sélectionnez toute partie de ce tutoriel qui ne correspond plus à HAX.",
+  "about": "Mettez les lunettes. Sur Learn, elles ajoutent la lentille de mise à jour : pointez les parties obsolètes d’un tutoriel, puis copiez un prompt pour une pull request ou ouvrez une issue",
+  "emptyTitle": "Pointez ce qui est obsolète",
+  "emptyHint": "Sélectionnez une étape, une capture d’écran, la vidéo ou toute partie d’un tutoriel qui ne correspond plus à HAX. Chaque élément sélectionné est ajouté ici.",
+  "problem": "Ce qui est obsolète",
+  "problemHelp": "Ce que HAX fait désormais et que le tutoriel ne montre pas.",
+  "fix": "Ce qu’il faudrait dire ou montrer maintenant (facultatif)",
+  "note": "Autre chose (facultatif)",
+  "remove": "Supprimer",
+  "copy": "Copier le prompt",
+  "report": "Signaler",
+  "reportHelp": "Ouvre une nouvelle issue sur GitHub avec tout cela déjà rempli. Il vous faut un compte GitHub.",
+  "clear": "Recommencer",
+  "preview": "Aperçu du prompt",
+  "copied": "Prompt copié.",
+  "blocked": "La copie est bloquée ici. Le prompt est sélectionné ci-dessous : copiez-le à partir de là.",
+  "added": "{kind} : ajout effectué.",
+  "same": "Cette partie est déjà dans la liste.",
+  "needs": "Il manque encore : ce qui est obsolète, pour chaque partie.",
+  "video": "Une vidéo : s’il faut la réenregistrer, indiquez ce qui a changé."
+}

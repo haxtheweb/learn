@@ -1,0 +1,23 @@
+{
+  "lens": "Uuenda",
+  "lensSay": "Uuendamise lääts. Vali selle õpetuse mis tahes osa, mis enam HAX-iga ei klapi.",
+  "about": "Pane prillid ette. Learnis lisavad need uuendamise läätse: osuta õpetuse aegunud osadele, seejärel kopeeri viip tõmbetaotluse jaoks või ava probleemiteade",
+  "emptyTitle": "Osuta sellele, mis on aegunud",
+  "emptyHint": "Vali samm, kuvatõmmis, video või õpetuse mis tahes osa, mis enam HAX-iga ei klapi. Iga valitud osa lisatakse siia.",
+  "problem": "Mis on aegunud",
+  "problemHelp": "Mida HAX nüüd teeb, mida õpetus ei näita.",
+  "fix": "Mida see peaks nüüd ütlema või näitama (valikuline)",
+  "note": "Midagi muud (valikuline)",
+  "remove": "Eemalda",
+  "copy": "Kopeeri viip",
+  "report": "Teata sellest",
+  "reportHelp": "Avab GitHubis uue probleemiteate, kus kõik see on juba täidetud. Vajad GitHubi kontot.",
+  "clear": "Alusta otsast",
+  "preview": "Viiba eelvaade",
+  "copied": "Viip kopeeritud.",
+  "blocked": "Siin on kopeerimine blokeeritud. Viip on allpool valitud: kopeeri see sealt.",
+  "added": "Lisatud: {kind}.",
+  "same": "See osa on juba loendis.",
+  "needs": "Veel vaja: mis on iga osa puhul aegunud.",
+  "video": "Video: kui see tuleb uuesti salvestada, kirjelda, mis muutus."
+}

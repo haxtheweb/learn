@@ -1,0 +1,23 @@
+{
+  "lens": "Kemas kini",
+  "lensSay": "Lensa Kemas kini. Pilih mana-mana bahagian tutorial ini yang tidak lagi sepadan dengan HAX.",
+  "about": "Pakai gogal. Di Learn, gogal menambah lensa Kemas kini: tunjuk pada bahagian tutorial yang sudah lapuk, kemudian salin gesaan untuk pull request atau buka issue",
+  "emptyTitle": "Tunjukkan apa yang sudah lapuk",
+  "emptyHint": "Pilih satu langkah, tangkapan skrin, video atau mana-mana bahagian tutorial yang tidak lagi sepadan dengan HAX. Setiap yang anda pilih ditambah di sini.",
+  "problem": "Apa yang sudah lapuk",
+  "problemHelp": "Apa yang HAX lakukan sekarang tetapi tidak ditunjukkan oleh tutorial.",
+  "fix": "Apa yang sepatutnya dikatakan atau ditunjukkan sekarang (pilihan)",
+  "note": "Apa-apa lagi (pilihan)",
+  "remove": "Alih keluar",
+  "copy": "Salin gesaan",
+  "report": "Laporkan",
+  "reportHelp": "Membuka issue baharu di GitHub dengan semua ini telah diisi. Anda memerlukan akaun GitHub.",
+  "clear": "Mula semula",
+  "preview": "Pratonton gesaan",
+  "copied": "Gesaan disalin.",
+  "blocked": "Penyalinan disekat di sini. Gesaan dipilih di bawah: salin dari situ.",
+  "added": "{kind} ditambah.",
+  "same": "Bahagian itu sudah ada dalam senarai.",
+  "needs": "Masih diperlukan: apa yang sudah lapuk, bagi setiap bahagian.",
+  "video": "Video: jika perlu dirakam semula, nyatakan apa yang berubah."
+}

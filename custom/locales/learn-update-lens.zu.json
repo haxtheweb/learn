@@ -1,0 +1,23 @@
+{
+  "lens": "Buyekeza",
+  "lensSay": "Ilensi yokubuyekeza. Khetha noma iyiphi ingxenye yalesi sifundo engasahambisani ne-HAX.",
+  "about": "Faka izibuko. Ku-Learn zengeza ilensi yokuBuyekeza: khomba izingxenye zokokufundisa eziphelelwe yisikhathi, bese ukopisha umyalelo we-pull request noma uvule i-issue",
+  "emptyTitle": "Khomba okuphelelwe yisikhathi",
+  "emptyHint": "Khetha isinyathelo, isithombe-skrini, ividiyo noma iyiphi ingxenye yokokufundisa engasahambisani ne-HAX. Ngayinye oyikhethayo yengezwa lapha.",
+  "problem": "Yini ephelelwe yisikhathi",
+  "problemHelp": "Lokho i-HAX ekwenzayo manje okungaboniswa yilokhu kufundisa.",
+  "fix": "Lokho okufanele ikusho noma ikubonise manje (akuphoqelekile)",
+  "note": "Noma yini enye (akuphoqelekile)",
+  "remove": "Susa",
+  "copy": "Kopisha umyalelo",
+  "report": "Kubike",
+  "reportHelp": "Ivula i-issue entsha ku-GitHub konke lokhu sekugcwalisiwe. Udinga i-akhawunti ye-GitHub.",
+  "clear": "Qala phansi",
+  "preview": "Ukubuka kuqala umyalelo",
+  "copied": "Umyalelo ukopishiwe.",
+  "blocked": "Ukukopisha kuvinjiwe lapha. Umyalelo ukhethiwe ngezansi: wukopishe lapho.",
+  "added": "Kwengeziwe: {kind}.",
+  "same": "Leyo ngxenye isivele isohlwini.",
+  "needs": "Kusadingeka: okuphelelwe yisikhathi, engxenyeni ngayinye.",
+  "video": "Ividiyo: uma idinga ukuqoshwa futhi, yisho ukuthi yini eshintshile."
+}

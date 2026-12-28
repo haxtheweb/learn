@@ -1,0 +1,23 @@
+{
+  "lens": "Aghjurnà",
+  "lensSay": "Lente d'aghjurnamentu. Selezziunate ogni parte di stu tutoriale chì ùn currisponde più à HAX.",
+  "about": "Mettite l'ochjali. In Learn aghjunghjenu a lente d'aghjurnamentu: puntate e parte di un tutoriale chì sò superate, dopu cupiate un prompt per una pull request o aprite una issue",
+  "emptyTitle": "Puntate ciò chì hè superatu",
+  "emptyHint": "Selezziunate una tappa, una cattura di schermu, u video o ogni parte di un tutoriale chì ùn currisponde più à HAX. Ogni selezzione s'aghjunghje quì.",
+  "problem": "Ciò chì hè superatu",
+  "problemHelp": "Ciò chì HAX face avà è chì u tutoriale ùn mostra micca.",
+  "fix": "Ciò ch'ellu duverebbe dì o mustrà avà (facultativu)",
+  "note": "Altra cosa (facultativu)",
+  "remove": "Caccià",
+  "copy": "Cupià u prompt",
+  "report": "Signalallu",
+  "reportHelp": "Apre una nova issue in GitHub cù tuttu què digià empiutu. Vi ci vole un contu GitHub.",
+  "clear": "Ricumincià",
+  "preview": "Anteprima di u prompt",
+  "copied": "Prompt cupiatu.",
+  "blocked": "A copia hè bluccata quì. U prompt hè selezziunatu quì sottu: cupiatelu da quì.",
+  "added": "{kind} aghjuntu.",
+  "same": "Sta parte hè digià in a lista.",
+  "needs": "Manca ancu: ciò chì hè superatu, per ogni parte.",
+  "video": "Un video: s'ellu ci vole à registrallu torna, dite ciò chì hè cambiatu."
+}

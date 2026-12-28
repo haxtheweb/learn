@@ -4,9 +4,10 @@
  */
 import { html, css } from "@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElementTheme.js";
 import { DDD } from "@haxtheweb/d-d-d/d-d-d.js";
-import { LEARN_ERAS, LearnEraMixin, setLearnEra, learnErasReady } from "./learn-era.js";
+import { LEARN_ERAS, LearnEraMixin, setLearnEra, learnErasReady, learnMedium } from "./learn-era.js";
+import { LearnWordsMixin } from "./learn-words.js";
 
-export class LearnEraSwitcher extends LearnEraMixin(DDD) {
+export class LearnEraSwitcher extends LearnWordsMixin(LearnEraMixin(DDD)) {
   static get tag() {
     return "learn-era-switcher";
   }
@@ -85,7 +86,7 @@ export class LearnEraSwitcher extends LearnEraMixin(DDD) {
   }
   render() {
     return html`
-      <p class="label" id="l">Time machine: pick a period</p>
+      <p class="label" id="l">${this.t.pick}</p>
       <div class="eras" role="group" aria-labelledby="l">
         ${LEARN_ERAS.map(
           (e) => html`<button
@@ -94,8 +95,8 @@ export class LearnEraSwitcher extends LearnEraMixin(DDD) {
             aria-pressed="${this.era === e.id ? "true" : "false"}"
             @click="${() => setLearnEra(e.id)}"
           >
-            <span class="when">${this.era === e.id ? "✓ " : ""}${e.label}</span>
-            <span class="how">${e.medium}</span>
+            <span class="when">${this.era === e.id ? "✓ " : ""}${e.id === "today" ? this.t.today : e.label}</span>
+            <span class="how">${learnMedium(e, this.t)}</span>
           </button>`,
         )}
       </div>

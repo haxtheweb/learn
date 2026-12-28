@@ -1,0 +1,23 @@
+{
+  "lens": "Posodobi",
+  "lensSay": "Leča Posodobi. Izberite kateri koli del te vadnice, ki se ne ujema več s HAX.",
+  "about": "Nadenite si očala. V Learn dodajo lečo Posodobi: pokažite na zastarele dele vadnice, nato kopirajte poziv za zahtevo za poteg ali odprite prijavo težave",
+  "emptyTitle": "Pokažite, kaj je zastarelo",
+  "emptyHint": "Izberite korak, posnetek zaslona, videoposnetek ali kateri koli del vadnice, ki se ne ujema več s HAX. Vsak izbrani del se doda sem.",
+  "problem": "Kaj je zastarelo",
+  "problemHelp": "Kaj HAX zdaj počne, vadnica pa tega ne prikaže.",
+  "fix": "Kaj bi moralo zdaj pisati ali biti prikazano (neobvezno)",
+  "note": "Še kaj drugega (neobvezno)",
+  "remove": "Odstrani",
+  "copy": "Kopiraj poziv",
+  "report": "Prijavi",
+  "reportHelp": "Na GitHub odpre novo prijavo težave z vsemi temi podatki. Potrebujete račun GitHub.",
+  "clear": "Začni znova",
+  "preview": "Predogled poziva",
+  "copied": "Poziv je kopiran.",
+  "blocked": "Kopiranje je tukaj blokirano. Poziv je spodaj označen: kopirajte ga od tam.",
+  "added": "Dodano: {kind}.",
+  "same": "Ta del je že na seznamu.",
+  "needs": "Manjka še: kaj je zastarelo, za vsak del.",
+  "video": "Videoposnetek: če ga je treba posneti znova, povejte, kaj se je spremenilo."
+}

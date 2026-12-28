@@ -1,0 +1,23 @@
+{
+  "lens": "Bijwerken",
+  "lensSay": "Lens Bijwerken. Selecteer een onderdeel van deze tutorial dat niet meer overeenkomt met HAX.",
+  "about": "Zet de bril op. Op Learn voegt die de lens Bijwerken toe: wijs de verouderde delen van een tutorial aan en kopieer dan een prompt voor een pull request of open een issue",
+  "emptyTitle": "Wijs aan wat verouderd is",
+  "emptyHint": "Selecteer een stap, een schermafbeelding, de video of een ander deel van een tutorial dat niet meer overeenkomt met HAX. Alles wat je selecteert, wordt hier toegevoegd.",
+  "problem": "Wat er verouderd is",
+  "problemHelp": "Wat HAX nu doet en de tutorial niet laat zien.",
+  "fix": "Wat er nu zou moeten staan of te zien moeten zijn (optioneel)",
+  "note": "Verder nog iets (optioneel)",
+  "remove": "Verwijderen",
+  "copy": "Prompt kopiëren",
+  "report": "Melden",
+  "reportHelp": "Opent een nieuw issue op GitHub waarin dit allemaal al is ingevuld. Je hebt een GitHub-account nodig.",
+  "clear": "Opnieuw beginnen",
+  "preview": "Voorbeeld van de prompt",
+  "copied": "Prompt gekopieerd.",
+  "blocked": "Kopiëren is hier geblokkeerd. De prompt is hieronder geselecteerd: kopieer hem daar.",
+  "added": "{kind} toegevoegd.",
+  "same": "Dat deel staat al in de lijst.",
+  "needs": "Nog nodig: wat er verouderd is, voor elk deel.",
+  "video": "Een video: als die opnieuw moet worden opgenomen, vermeld dan wat er veranderd is."
+}

@@ -1,0 +1,23 @@
+{
+  "lens": "Aktualizuj",
+  "lensSay": "Soczewka aktualizacji. Zaznacz dowolną część tego samouczka, która nie zgadza się już z HAX.",
+  "about": "Załóż gogle. W Learn dodają soczewkę aktualizacji: wskaż nieaktualne części samouczka, a potem skopiuj polecenie do pull requesta lub otwórz zgłoszenie",
+  "emptyTitle": "Wskaż, co jest nieaktualne",
+  "emptyHint": "Zaznacz krok, zrzut ekranu, film lub dowolną część samouczka, która nie zgadza się już z HAX. Każde zaznaczenie zostanie dodane tutaj.",
+  "problem": "Co jest nieaktualne",
+  "problemHelp": "Co HAX robi teraz, a czego samouczek nie pokazuje.",
+  "fix": "Co powinno być teraz napisane lub pokazane (opcjonalnie)",
+  "note": "Coś jeszcze (opcjonalnie)",
+  "remove": "Usuń",
+  "copy": "Kopiuj polecenie",
+  "report": "Zgłoś to",
+  "reportHelp": "Otwiera nowe zgłoszenie w GitHub z wypełnionymi wszystkimi danymi. Potrzebujesz konta GitHub.",
+  "clear": "Zacznij od nowa",
+  "preview": "Podgląd polecenia",
+  "copied": "Skopiowano polecenie.",
+  "blocked": "Kopiowanie jest tu zablokowane. Polecenie jest zaznaczone poniżej: skopiuj je stamtąd.",
+  "added": "Dodano: {kind}.",
+  "same": "Ta część jest już na liście.",
+  "needs": "Nadal brakuje: co jest nieaktualne, dla każdej części.",
+  "video": "Film: jeśli trzeba go nagrać ponownie, napisz, co się zmieniło."
+}

@@ -1,0 +1,23 @@
+{
+  "lens": "Cusboonaysii",
+  "lensSay": "Muraayadda cusboonaysiinta. Dooro qayb kasta oo casharkan ah oo aan hadda la jaanqaadin HAX.",
+  "about": "Xiro okiyaalaha. Gudaha Learn waxay ku darayaan muraayadda Cusboonaysii: tilmaan qaybaha casharka ee duugoobay, kadib koobiyee tilmaan loogu talagalay pull request ama fur arrin",
+  "emptyTitle": "Tilmaan waxa duugoobay",
+  "emptyHint": "Dooro tallaabo, sawir shaashadeed, muuqaalka ama qayb kasta oo cashar ah oo aan hadda la jaanqaadin HAX. Mid kasta oo aad doorato halkan ayaa lagu darayaa.",
+  "problem": "Maxaa duugoobay",
+  "problemHelp": "Waxa HAX hadda sameeyo ee aan casharku muujin.",
+  "fix": "Waxa ay tahay inuu hadda yiraahdo ama muujiyo (ikhtiyaari)",
+  "note": "Wax kale (ikhtiyaari)",
+  "remove": "Ka saar",
+  "copy": "Koobiyee tilmaanta",
+  "report": "Soo sheeg",
+  "reportHelp": "Waxay GitHub ka furaysaa arrin cusub oo waxaas oo dhan ku buuxaan. Waxaad u baahan tahay koonto GitHub.",
+  "clear": "Dib u bilow",
+  "preview": "Hordhaca tilmaanta",
+  "copied": "Tilmaanta waa la koobiyeeyay.",
+  "blocked": "Koobiyeyntu halkan waa ka xiran tahay. Tilmaanta hoos ayaa lagu doortay: halkaas ka koobiyee.",
+  "added": "{kind} waa lagu daray.",
+  "same": "Qaybtaas horeba liiska ayay ugu jirtaa.",
+  "needs": "Weli waxaa loo baahan yahay: waxa duugoobay, qayb kasta.",
+  "video": "Muuqaal: haddii dib loo duubayo, sheeg waxa isbeddelay."
+}

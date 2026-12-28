@@ -1,0 +1,23 @@
+{
+  "lens": "Atjaunināt",
+  "lensSay": "Atjaunināšanas lēca. Atlasiet jebkuru šīs pamācības daļu, kas vairs neatbilst HAX.",
+  "about": "Uzlieciet brilles. Vietnē Learn tās pievieno atjaunināšanas lēcu: norādiet uz novecojušām pamācības daļām, tad nokopējiet uzvedni izmaiņu pieprasījumam vai atveriet problēmas pieteikumu",
+  "emptyTitle": "Norādiet uz to, kas ir novecojis",
+  "emptyHint": "Atlasiet soli, ekrānuzņēmumu, video vai jebkuru pamācības daļu, kas vairs neatbilst HAX. Katra atlasītā daļa tiek pievienota šeit.",
+  "problem": "Kas ir novecojis",
+  "problemHelp": "Ko HAX tagad dara, bet pamācība to nerāda.",
+  "fix": "Kas tajā tagad būtu jāsaka vai jārāda (neobligāti)",
+  "note": "Vēl kas (neobligāti)",
+  "remove": "Noņemt",
+  "copy": "Kopēt uzvedni",
+  "report": "Ziņot",
+  "reportHelp": "Atver GitHub jaunu problēmas pieteikumu, kurā viss šis jau ir aizpildīts. Nepieciešams GitHub konts.",
+  "clear": "Sākt no jauna",
+  "preview": "Uzvednes priekšskatījums",
+  "copied": "Uzvedne nokopēta.",
+  "blocked": "Kopēšana šeit ir bloķēta. Uzvedne zemāk ir atlasīta: nokopējiet to no turienes.",
+  "added": "Pievienots: {kind}.",
+  "same": "Šī daļa jau ir sarakstā.",
+  "needs": "Vēl jānorāda katrai daļai, kas ir novecojis.",
+  "video": "Video: ja tas jāieraksta vēlreiz, aprakstiet, kas mainījies."
+}

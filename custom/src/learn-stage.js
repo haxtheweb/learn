@@ -6,6 +6,7 @@
 import { html, css } from "@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElementTheme.js";
 import { DDD } from "@haxtheweb/d-d-d/d-d-d.js";
 import { LearnEraMixin, setLearnEra, learnEraStyles } from "./learn-era.js";
+import { LearnWordsMixin, fill } from "./learn-words.js";
 
 // The stage only shows on a page with a video, so its players load then,
 // not with the theme: the video player alone is ~40 KB the home page and every
@@ -27,7 +28,7 @@ function loadStageMedia() {
   return stageMedia;
 }
 
-export class LearnStage extends LearnEraMixin(DDD) {
+export class LearnStage extends LearnWordsMixin(LearnEraMixin(DDD)) {
   static get tag() {
     return "learn-stage";
   }
@@ -248,20 +249,20 @@ export class LearnStage extends LearnEraMixin(DDD) {
     switch (this.era) {
       case "1800s":
         return html`<div class="stage">
-          <p>Plate I.</p>
+          <p>${this.t.plate}</p>
           <h2>${p.title}</h2>
-          <p>Moving pictures are promised for a later edition. In this one the lesson is set in type below, with plates.</p>
+          <p>${this.t.laterEdition}</p>
           <button type="button" id="skip-century" @click="${() => setLearnEra("1980s")}">
-            Skip ahead a century to watch it
+            ${this.t.skipCentury}
           </button>
         </div>`;
       case "1940s":
         return html`<div class="stage radio">
           <div class="grille" aria-hidden="true"></div>
           <div>
-            <span class="dial">640 kc: the Learn HAX hour</span>
+            <span class="dial">${this.t.dial}</span>
             <h2>${p.title}</h2>
-            <p>The lesson's own sound, without the picture. The script is below.</p>
+            <p>${this.t.soundOnly}</p>
             <video-player
               audio-only
               source="${p.video}"
@@ -279,7 +280,7 @@ export class LearnStage extends LearnEraMixin(DDD) {
               presenter="HAX"
               kicker="Learn HAX"
             ></retro-tv-title-sequence>
-            <div channel="4" label="The tutorial video, ${p.title}" class="screenfill">${this.picture()}</div>
+            <div channel="4" label="${fill(this.t.tutorialVideo, { title: p.title })}" class="screenfill">${this.picture()}</div>
             <retro-tv-static channel="5"></retro-tv-static>
           </retro-tv>
           <div class="row">
@@ -289,7 +290,7 @@ export class LearnStage extends LearnEraMixin(DDD) {
               class="go"
               @click="${() => this.shadowRoot.querySelector("retro-tv").tune(4)}"
             >
-              ▶ Play the tape (CH 4)
+              ▶ ${this.t.playTape}
             </button>
             <button
               type="button"
@@ -300,7 +301,7 @@ export class LearnStage extends LearnEraMixin(DDD) {
                 tv.replay();
               }}"
             >
-              ◀◀ Rewind to the titles
+              ◀◀ ${this.t.rewind}
             </button>
           </div>
         </div>`;
@@ -310,11 +311,11 @@ export class LearnStage extends LearnEraMixin(DDD) {
           ${this.playing
             ? html`${this.player()}
                 <p></p>
-                <button type="button" id="menu" @click="${() => (this.playing = false)}">Menu</button>`
-            : html`<p>Main menu. ${p.chapters.length} chapters.</p>
+                <button type="button" id="menu" @click="${() => (this.playing = false)}">${this.t.menu}</button>`
+            : html`<p>${fill(this.t.mainMenu, { count: p.chapters.length })}</p>
                 <div class="menu">
                   <button type="button" id="play-disc" class="go" @click="${() => (this.playing = true)}">
-                    ▶ Play tutorial
+                    ▶ ${this.t.playTutorial}
                   </button>
                   <button
                     type="button"
@@ -322,7 +323,7 @@ export class LearnStage extends LearnEraMixin(DDD) {
                     aria-expanded="${this.chaptersOpen ? "true" : "false"}"
                     @click="${() => (this.chaptersOpen = !this.chaptersOpen)}"
                   >
-                    Chapter selection
+                    ${this.t.chapters}
                   </button>
                   ${this.chaptersOpen
                     ? html`<ol>
@@ -335,13 +336,13 @@ export class LearnStage extends LearnEraMixin(DDD) {
                       </ol>`
                     : ""}
                   ${p.gallery
-                    ? html`<button type="button" id="gallery" @click="${() => this.go(p.gallery)}">Gallery</button>`
+                    ? html`<button type="button" id="gallery" @click="${() => this.go(p.gallery)}">${this.t.gallery}</button>`
                     : ""}
                 </div>`}
         </div>`;
       default:
         return html`<div class="stage">
-          <h2>HAXTube beta: ${p.title}</h2>
+          <h2>${fill(this.t.tube, { title: p.title })}</h2>
           ${this.player()}
         </div>`;
     }

@@ -1,0 +1,23 @@
+{
+  "lens": "Aġġorna",
+  "lensSay": "Lenti Aġġorna. Agħżel kwalunkwe parti ta' dan it-tutorial li m'għadhiex taqbel ma' HAX.",
+  "about": "Ilbes in-nuċċalijiet. Fuq Learn iżidu l-lenti Aġġorna: immarka l-partijiet ta' tutorial li skadew, imbagħad ikkopja prompt għal pull request jew iftaħ issue",
+  "emptyTitle": "Immarka x'hu skadut",
+  "emptyHint": "Agħżel pass, screenshot, il-vidjow jew kwalunkwe parti ta' tutorial li m'għadhiex taqbel ma' HAX. Kull waħda li tagħżel tiżdied hawn.",
+  "problem": "X'hu skadut",
+  "problemHelp": "X'jagħmel HAX issa li t-tutorial ma jurix.",
+  "fix": "X'għandu jgħid jew juri issa (mhux obbligatorju)",
+  "note": "Xi ħaġa oħra (mhux obbligatorju)",
+  "remove": "Neħħi",
+  "copy": "Ikkopja l-prompt",
+  "report": "Irrappurtah",
+  "reportHelp": "Jiftaħ issue ġdida fuq GitHub b'dan kollu mimli. Teħtieġ kont GitHub.",
+  "clear": "Ibda mill-ġdid",
+  "preview": "Previżjoni tal-prompt",
+  "copied": "Il-prompt ġie kkupjat.",
+  "blocked": "L-ikkupjar huwa mblukkat hawn. Il-prompt magħżul jinsab hawn taħt: ikkupjah minn hemm.",
+  "added": "Miżjud: {kind}.",
+  "same": "Dik il-parti diġà tinsab fil-lista.",
+  "needs": "Għad jonqos: x'hu skadut, għal kull parti.",
+  "video": "Vidjow: jekk jeħtieġ li jerġa' jiġi rrekordjat, għid x'inbidel."
+}

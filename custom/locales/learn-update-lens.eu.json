@@ -1,0 +1,23 @@
+{
+  "lens": "Eguneratu",
+  "lensSay": "Eguneratze-lentea. Hautatu tutorial honetan HAXekin jada bat ez datorren edozein zati.",
+  "about": "Jarri betaurrekoak. Learn gunean Eguneratu lentea gehitzen dute: seinalatu tutorialaren zaharkitutako zatiak, eta gero kopiatu pull request baterako prompt bat edo ireki issue bat",
+  "emptyTitle": "Seinalatu zaharkituta dagoena",
+  "emptyHint": "Hautatu HAXekin jada bat ez datorren urrats bat, pantaila-argazki bat, bideoa edo tutorialaren edozein zati. Hautatzen duzun bakoitza hemen gehitzen da.",
+  "problem": "Zer dago zaharkituta",
+  "problemHelp": "HAXek orain egiten duena eta tutorialak erakusten ez duena.",
+  "fix": "Zer esan edo erakutsi beharko lukeen orain (aukerakoa)",
+  "note": "Beste edozer (aukerakoa)",
+  "remove": "Kendu",
+  "copy": "Kopiatu prompta",
+  "report": "Eman horren berri",
+  "reportHelp": "Issue berri bat irekitzen du GitHub-en, hau guztia beteta. GitHub kontu bat behar duzu.",
+  "clear": "Hasi berriro",
+  "preview": "Promptaren aurrebista",
+  "copied": "Prompta kopiatu da.",
+  "blocked": "Kopiatzea blokeatuta dago hemen. Prompta behean hautatuta dago: kopiatu handik.",
+  "added": "Gehituta: {kind}.",
+  "same": "Zati hori zerrendan dago dagoeneko.",
+  "needs": "Oraindik falta da: zer dagoen zaharkituta, zati bakoitzean.",
+  "video": "Bideo bat: berriro grabatu behar bada, esan zer aldatu den."
+}
